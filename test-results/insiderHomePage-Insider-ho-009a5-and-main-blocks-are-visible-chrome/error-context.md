@@ -1,0 +1,1253 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - navigation [ref=e6]:
+        - link "Partners Partners" [ref=e7] [cursor=pointer]:
+          - /url: /partners
+        - link "Insider One Academy Insider One Academy" [ref=e8] [cursor=pointer]:
+          - /url: https://academy.useinsider.com/
+        - link "Help Center Help Center" [ref=e9] [cursor=pointer]:
+          - /url: https://useinsiderhelp.zendesk.com/hc/en-us
+        - link "Contact Us Contact Us" [ref=e10] [cursor=pointer]:
+          - /url: /contact-us
+      - generic [ref=e11]:
+        - link "Login" [ref=e12] [cursor=pointer]:
+          - /url: https://inone.useinsider.com/login
+        - generic [ref=e13]:
+          - button "English" [ref=e14] [cursor=pointer]:
+            - img [ref=e16]
+            - generic [ref=e19]: English
+            - img [ref=e21]
+          - generic:
+            - link "English":
+              - /url: https://insiderone.com/
+            - link "Français":
+              - /url: https://insiderone.com/fr/
+            - link "Español":
+              - /url: https://insiderone.com/es/
+            - link "Português":
+              - /url: https://insiderone.com/pt/
+            - link "한국어":
+              - /url: https://insiderone.com/ko/
+            - link "繁體中文":
+              - /url: https://insiderone.com/zh-hant/
+    - generic [ref=e24]:
+      - link [ref=e26] [cursor=pointer]:
+        - /url: https://insiderone.com
+        - img [ref=e28]
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - text: Home
+          - generic [ref=e42]:
+            - button "Platform Platform" [ref=e43] [cursor=pointer]:
+              - text: Platform
+              - img [ref=e45]
+              - text: Platform
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - heading "OVERVIEW" [level=3]
+                    - list:
+                      - listitem:
+                        - link "Platform Overview Platform Overview Explore Insider One, everything you need, nothing you don’t, all in one place Explore Insider One, everything you need, nothing you don’t, all in one place":
+                          - /url: /platform/
+                          - generic:
+                            - generic:
+                              - img
+                              - img
+                            - text: Platform Overview Platform Overview
+                          - paragraph: Explore Insider One, everything you need, nothing you don’t, all in one place Explore Insider One, everything you need, nothing you don’t, all in one place
+                  - generic:
+                    - generic:
+                      - heading "100+ INTEGRATIONS" [level=3]
+                    - list:
+                      - listitem:
+                        - link "Integration Hub Integration Hub Connect Insider One with your entire MarTech stack, effortlessly, securely, instantly Connect Insider One with your entire MarTech stack, effortlessly, securely, instantly":
+                          - /url: /integrations/
+                          - generic:
+                            - generic:
+                              - img
+                              - img
+                            - text: Integration Hub Integration Hub
+                          - paragraph: Connect Insider One with your entire MarTech stack, effortlessly, securely, instantly Connect Insider One with your entire MarTech stack, effortlessly, securely, instantly
+                - generic:
+                  - generic:
+                    - heading "CAPABILITIES" [level=3]
+                  - list:
+                    - listitem:
+                      - link "Sirius AI™ Sirius AI™":
+                        - /url: /ai-overview/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Sirius AI™ Sirius AI™
+                    - listitem:
+                      - link "Customer Data Management Customer Data Management":
+                        - /url: /customer-data-management/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Customer Data Management Customer Data Management
+                    - listitem:
+                      - link "Personalization Personalization":
+                        - /url: /ai-personalization/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Personalization Personalization
+                    - listitem:
+                      - link "Journey Orchestration Journey Orchestration":
+                        - /url: /customer-journey/orchestration/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Journey Orchestration Journey Orchestration
+                    - listitem:
+                      - link "Reporting & Data Reporting & Data":
+                        - /url: /reporting-analytics/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Reporting & Data Reporting & Data
+                    - listitem:
+                      - link "Behavioral Analytics Behavioral Analytics":
+                        - /url: /behavioral-analytics/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Behavioral Analytics Behavioral Analytics
+                - generic:
+                  - generic:
+                    - heading "CHANNELS" [level=3]
+                  - list:
+                    - listitem:
+                      - link "Web Web":
+                        - /url: /channels/web/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Web Web
+                    - listitem:
+                      - link "Email Email":
+                        - /url: /channels/email/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Email Email
+                    - listitem:
+                      - link "Site Search Site Search":
+                        - /url: /eureka-search/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Site Search Site Search
+                    - listitem:
+                      - link "Conversational CX Conversational CX":
+                        - /url: /conversational-cx/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Conversational CX Conversational CX
+                    - listitem:
+                      - link "WhatsApp WhatsApp":
+                        - /url: /channels/whatsapp/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: WhatsApp WhatsApp
+                    - listitem:
+                      - link "Web Push Web Push":
+                        - /url: /channels/web-push/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Web Push Web Push
+                    - listitem:
+                      - link "InStory InStory":
+                        - /url: /instory-product-discovery-solution/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: InStory InStory
+                    - listitem:
+                      - link "App App":
+                        - /url: /channels/app/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: App App
+                    - listitem:
+                      - link "SMS & RCS SMS & RCS":
+                        - /url: /channels/sms/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: SMS & RCS SMS & RCS
+                - generic:
+                  - generic:
+                    - heading "WHY INSIDER ONE" [level=3]
+                  - list:
+                    - listitem:
+                      - link "Join the $0 Migration Movement™ Join the $0 Migration Movement™ Migration without fear, lock‑in, or hidden costs. Migration without fear, lock‑in, or hidden costs.":
+                        - /url: https://insiderone.com/the-zero-dollar-migration-movement/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Join the $0 Migration Movement™ Join the $0 Migration Movement™
+                        - paragraph: Migration without fear, lock‑in, or hidden costs. Migration without fear, lock‑in, or hidden costs.
+                    - listitem:
+                      - link "The Insider One Difference The Insider One Difference Discover what makes us different Discover what makes us different":
+                        - /url: /why-insiderone/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: The Insider One Difference The Insider One Difference
+                        - paragraph: Discover what makes us different Discover what makes us different
+                    - listitem:
+                      - link "Compare Vendors Compare Vendors Find out how we compare to other industry players Find out how we compare to other industry players":
+                        - /url: /compare-insiderone/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Compare Vendors Compare Vendors
+                        - paragraph: Find out how we compare to other industry players Find out how we compare to other industry players
+                    - listitem:
+                      - link "Switch to Insider One Switch to Insider One Discover why world’s best-loved brands choose Insider One Discover why world’s best-loved brands choose Insider One":
+                        - /url: /insiderone-switch/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Switch to Insider One Switch to Insider One
+                        - paragraph: Discover why world’s best-loved brands choose Insider One Discover why world’s best-loved brands choose Insider One
+          - generic [ref=e47]:
+            - button "Industries Industries" [ref=e48] [cursor=pointer]:
+              - text: Industries
+              - img [ref=e50]
+              - text: Industries
+            - generic:
+              - generic:
+                - link "Success Story":
+                  - /url: /case-studies/mac-cosmetics/
+                  - list:
+                    - listitem:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Success Story
+                - generic:
+                  - list:
+                    - listitem:
+                      - link "Retail & Ecommerce Retail & Ecommerce From first click to repeat purchase, create experiences your customers will love From first click to repeat purchase, create experiences your customers will love":
+                        - /url: /industries/retail/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Retail & Ecommerce Retail & Ecommerce
+                        - paragraph: From first click to repeat purchase, create experiences your customers will love From first click to repeat purchase, create experiences your customers will love
+                    - listitem:
+                      - link "Financial Services Financial Services Build trust and loyalty with personalized experiences that increase engagement and retention Build trust and loyalty with personalized experiences that increase engagement and retention":
+                        - /url: /industries/finance/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Financial Services Financial Services
+                        - paragraph: Build trust and loyalty with personalized experiences that increase engagement and retention Build trust and loyalty with personalized experiences that increase engagement and retention
+                    - listitem:
+                      - link "Travel & Hospitality Travel & Hospitality Inspire travelers, personalize the journey, boost bookings, and drive ancillary revenue Inspire travelers, personalize the journey, boost bookings, and drive ancillary revenue":
+                        - /url: /industries/travel/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Travel & Hospitality Travel & Hospitality
+                        - paragraph: Inspire travelers, personalize the journey, boost bookings, and drive ancillary revenue Inspire travelers, personalize the journey, boost bookings, and drive ancillary revenue
+                - generic:
+                  - list:
+                    - listitem:
+                      - link "Beauty & Cosmetics Beauty & Cosmetics From skincare to self-care, engage customers with personalization, precision and style From skincare to self-care, engage customers with personalization, precision and style":
+                        - /url: /beauty-cosmetics/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Beauty & Cosmetics Beauty & Cosmetics
+                        - paragraph: From skincare to self-care, engage customers with personalization, precision and style From skincare to self-care, engage customers with personalization, precision and style
+                    - listitem:
+                      - link "Automotive Automotive Connect the digital and showroom experience to accelerate engagement, leads, and retention Connect the digital and showroom experience to accelerate engagement, leads, and retention":
+                        - /url: /industries/automotive/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Automotive Automotive
+                        - paragraph: Connect the digital and showroom experience to accelerate engagement, leads, and retention Connect the digital and showroom experience to accelerate engagement, leads, and retention
+                    - listitem:
+                      - link "Telecommunications Telecommunications Reduce churn, boost loyalty, and personalize for every customer Reduce churn, boost loyalty, and personalize for every customer":
+                        - /url: /industries/telecom/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Telecommunications Telecommunications
+                        - paragraph: Reduce churn, boost loyalty, and personalize for every customer Reduce churn, boost loyalty, and personalize for every customer
+          - link "Customers Customers" [ref=e53] [cursor=pointer]:
+            - /url: /customers/
+          - generic [ref=e54]:
+            - button "Resources Resources" [ref=e55] [cursor=pointer]:
+              - text: Resources
+              - img [ref=e57]
+              - text: Resources
+            - generic:
+              - generic:
+                - link "Interactive Platform Tour Interactive Platform Tour Explore 80+ self-guided demos, no forms, no waiting Explore 80+ self-guided demos, no forms, no waiting":
+                  - /url: /product-demo-hub/%20
+                  - list:
+                    - listitem:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Interactive Platform Tour Interactive Platform Tour
+                        - paragraph: Explore 80+ self-guided demos, no forms, no waiting Explore 80+ self-guided demos, no forms, no waiting
+                - generic:
+                  - generic:
+                    - heading "INTERACTIVE TOOLS" [level=3]
+                  - list:
+                    - text: Product Demo Hub Explore Insider One and become unstoppable. Take a self-guided tour of 80+ demos and use cases tailored to your role, goals, or industry. No forms. No delay
+                    - listitem:
+                      - link "WhatsApp Explorer WhatsApp Explorer Discover the power of WhatsApp for business Discover the power of WhatsApp for business":
+                        - /url: /whatsapp-templates/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: WhatsApp Explorer WhatsApp Explorer
+                        - paragraph: Discover the power of WhatsApp for business Discover the power of WhatsApp for business
+                    - listitem:
+                      - link "SMS Template Library SMS Template Library 60+ templates for seamless SMS marketing 60+ templates for seamless SMS marketing":
+                        - /url: /sms-templates/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: SMS Template Library SMS Template Library
+                        - paragraph: 60+ templates for seamless SMS marketing 60+ templates for seamless SMS marketing
+                    - listitem:
+                      - link "CDP Explorer CDP Explorer Learn how to put your customer data into action Learn how to put your customer data into action":
+                        - /url: /cdp-use-cases-explorer/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: CDP Explorer CDP Explorer
+                        - paragraph: Learn how to put your customer data into action Learn how to put your customer data into action
+                - generic:
+                  - generic:
+                    - heading "OTHER RESOURCES" [level=3]
+                  - list:
+                    - listitem:
+                      - link "Case Studies Case Studies":
+                        - /url: /case-studies
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Case Studies Case Studies
+                    - listitem:
+                      - link "Blog Blog":
+                        - /url: /blog
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Blog Blog
+                    - listitem:
+                      - link "E-Books & Guides E-Books & Guides":
+                        - /url: /ebook
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: E-Books & Guides E-Books & Guides
+                    - listitem:
+                      - link "Glossary Glossary":
+                        - /url: /glossary
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Glossary Glossary
+          - text: Glossary Glossary Glossary Glossary
+        - generic [ref=e59]:
+          - link "Platform Tour" [ref=e60] [cursor=pointer]:
+            - /url: /product-demo-hub/
+          - link "Get a demo" [ref=e61] [cursor=pointer]:
+            - /url: /request-a-demo/
+            - text: Get a demo
+            - img [ref=e63]
+    - generic [ref=e67]:
+      - link "We're a Leader in the 2026 Gartner® MQ for Personalization" [ref=e68] [cursor=pointer]:
+        - /url: https://insiderone.com/gartner-magic-quadrant-2026-personalization-engines/?ref=website-announcement
+        - text: We're a Leader in the 2026 Gartner® MQ for Personalization
+        - img [ref=e70]
+      - button [ref=e74] [cursor=pointer]:
+        - img [ref=e76]
+  - main [ref=e79]:
+    - generic [ref=e82]:
+      - heading "Be unstoppable in customer engagement" [level=1] [ref=e84]:
+        - text: Be unstoppable in
+        - text: customer engagement
+      - paragraph [ref=e86]:
+        - text: One platform, every channel, infinite possibilities.
+        - text: CDP. AI. Personalization. Journey Orchestration. Reporting.
+      - generic [ref=e88]:
+        - textbox "Unlock your peak potential Unlock your peak potential" [ref=e89]:
+          - /placeholder: Enter your business email*
+        - img
+        - generic [ref=e90]:
+          - generic [ref=e91]: Unlock your peak potential
+          - paragraph [ref=e92]: Unlock your peak potential
+        - button "Get a demo Get a demo" [ref=e93] [cursor=pointer]:
+          - generic [ref=e94]: Get a demo
+          - generic [ref=e95]:
+            - img
+          - text: Get a demo
+      - heading "TRUSTED BY 2,000+ CUSTOMERS" [level=2] [ref=e96]
+    - generic [ref=e110]:
+      - generic [ref=e111]:
+        - img "Analyst Logo" [ref=e113]
+        - generic [ref=e114]:
+          - img "Rating Icons" [ref=e116]
+          - paragraph [ref=e117]: 4.9/5.0
+      - heading "Trusted by 2,000+ customers" [level=2] [ref=e119]
+      - link "See our user reviews on Gartner Peer Insights See our user reviews on Gartner Peer Insights" [ref=e121] [cursor=pointer]:
+        - /url: https://www.gartner.com/reviews/market/multichannel-marketing-hubs/vendor/insider-one/product/insider-one-164853777
+        - text: See our user reviews on Gartner Peer Insights
+        - img [ref=e123]
+        - text: See our user reviews on Gartner Peer Insights
+    - generic [ref=e130]:
+      - generic [ref=e131]:
+        - heading "Why more teams choose Insider One" [level=2] [ref=e132]
+        - paragraph [ref=e133]: The 3 reasons why more teams are ditching the drag and making the switch to Insider One.
+      - generic [ref=e134]:
+        - generic [ref=e137]:
+          - heading "Be first" [level=3] [ref=e138]
+          - paragraph [ref=e139]: Insider One Keeps you ahead with the most complete AI-native customer engagement plaform, fueled by the world’s most ambitous product roadmap, built to move faster than the market. Always first. Always forward.
+        - generic [ref=e142]:
+          - heading "Be focused" [level=3] [ref=e143]
+          - paragraph [ref=e144]: The Insider One Advantage delivers an unparalleled vendor experience from white-glove migration to rapid onboarding, reducing total cost of ownership, and accelerating time to value. Break free from everything that holds you back.
+        - generic [ref=e147]:
+          - heading "Be progressive" [level=3] [ref=e148]
+          - paragraph [ref=e149]: At the heart of Insider One is the Growth Makers Club. When exceptional minds collide, proven strategies emerge, results get shared, and learnings are shortcut. You think bigger and execute bolder. Here, every connection compounds your potential.
+    - generic [ref=e153]:
+      - generic [ref=e154]:
+        - heading "One platform. Everything you need. Nothing you don’t." [level=2] [ref=e156]:
+          - generic [ref=e157]: One platform.
+          - text: Everything you need. Nothing you don’t.
+        - paragraph [ref=e159]: Insider One connects everything marketing and customer engagement teams need to get ahead and stay ahead.
+      - generic [ref=e160]:
+        - generic [ref=e161]:
+          - link "AI AI" [ref=e163] [cursor=pointer]:
+            - /url: javascript:;
+            - text: AI
+            - img [ref=e165]
+            - generic [ref=e169]: AI
+          - link "CDP CDP" [ref=e171] [cursor=pointer]:
+            - /url: javascript:;
+            - text: CDP
+            - img [ref=e173]
+            - generic [ref=e175]: CDP
+          - generic [ref=e176]:
+            - link "Personalization Personalization":
+              - /url: javascript:;
+              - text: Personalization
+              - generic:
+                - img
+              - generic: Personalization
+          - link "Journey Orchestration Journey Orchestration" [ref=e178] [cursor=pointer]:
+            - /url: javascript:;
+            - text: Journey Orchestration
+            - img [ref=e180]
+            - generic [ref=e190]: Journey Orchestration
+          - link "Reporting and Insights Reporting and Insights" [ref=e192] [cursor=pointer]:
+            - /url: javascript:;
+            - text: Reporting and Insights
+            - img [ref=e194]
+            - generic [ref=e197]: Reporting and Insights
+        - generic [ref=e200]:
+          - group "1 / 15" [ref=e201]:
+            - link "AI Leverage the combined power of Agentic AI, Generative AI, and Predictive AI with our AI-native capabilities Learn More Learn More" [ref=e202] [cursor=pointer]:
+              - /url: /ai-overview/
+              - generic [ref=e205]:
+                - heading "AI" [level=3] [ref=e207]:
+                  - img [ref=e209]
+                  - generic [ref=e213]: AI
+                - paragraph [ref=e215]: Leverage the combined power of Agentic AI, Generative AI, and Predictive AI with our AI-native capabilities
+                - generic [ref=e216]:
+                  - generic [ref=e217]: Learn More Learn More
+                  - img [ref=e219]
+          - group "2 / 15" [ref=e222]:
+            - link "CDP Get a 360 view of customers to sharpen segmentation and activate customer data across every stage of the customer journey Learn More Learn More" [ref=e223] [cursor=pointer]:
+              - /url: /customer-data-management/
+              - generic [ref=e226]:
+                - heading "CDP" [level=3] [ref=e228]:
+                  - img [ref=e230]
+                  - generic [ref=e232]: CDP
+                - paragraph [ref=e234]: Get a 360 view of customers to sharpen segmentation and activate customer data across every stage of the customer journey
+                - generic [ref=e235]:
+                  - generic [ref=e236]: Learn More Learn More
+                  - img [ref=e238]
+          - group "3 / 15" [ref=e241]:
+            - link "Personalization Great experiences happen when you know your customers inside out. Combine the power of unified customer date and Sirius AI™ Learn More Learn More" [ref=e242] [cursor=pointer]:
+              - /url: /ai-personalization/
+              - generic [ref=e245]:
+                - heading "Personalization" [level=3] [ref=e247]:
+                  - img [ref=e249]
+                  - generic [ref=e254]: Personalization
+                - paragraph [ref=e256]: Great experiences happen when you know your customers inside out. Combine the power of unified customer date and Sirius AI™
+                - generic [ref=e257]:
+                  - generic [ref=e258]: Learn More Learn More
+                  - img [ref=e260]
+          - group "4 / 15" [ref=e263]:
+            - link "Journey Orchestration Orchestrate customer journeys across every touchpoint and channel Learn More Learn More" [ref=e264] [cursor=pointer]:
+              - /url: /customer-journey/orchestration/
+              - generic [ref=e267]:
+                - heading "Journey Orchestration" [level=3] [ref=e269]:
+                  - img [ref=e271]
+                  - generic [ref=e281]: Journey Orchestration
+                - paragraph [ref=e283]: Orchestrate customer journeys across every touchpoint and channel
+                - generic [ref=e284]:
+                  - generic [ref=e285]: Learn More Learn More
+                  - img [ref=e287]
+          - group "5 / 15" [ref=e290]:
+            - link "Reporting and Insights Make smarter decisions, faster. Build impactful campaigns and learn what's working with real-time insights and detailed performance reports Learn More Learn More" [ref=e291] [cursor=pointer]:
+              - /url: /reporting-analytics/
+              - generic [ref=e294]:
+                - heading "Reporting and Insights" [level=3] [ref=e296]:
+                  - img [ref=e298]
+                  - generic [ref=e301]: Reporting and Insights
+                - paragraph [ref=e303]: Make smarter decisions, faster. Build impactful campaigns and learn what's working with real-time insights and detailed performance reports
+                - generic [ref=e304]:
+                  - generic [ref=e305]: Learn More Learn More
+                  - img [ref=e307]
+          - group "6 / 15" [ref=e310]:
+            - link "AI Leverage the combined power of Agentic AI, Generative AI, and Predictive AI with our AI-native capabilities Learn More Learn More" [ref=e311] [cursor=pointer]:
+              - /url: /ai-overview/
+              - generic [ref=e314]:
+                - heading "AI" [level=3] [ref=e316]:
+                  - img [ref=e318]
+                  - generic [ref=e322]: AI
+                - paragraph [ref=e324]: Leverage the combined power of Agentic AI, Generative AI, and Predictive AI with our AI-native capabilities
+                - generic [ref=e325]:
+                  - generic [ref=e326]: Learn More Learn More
+                  - img [ref=e328]
+          - group "7 / 15" [ref=e331]:
+            - link "CDP Get a 360 view of customers to sharpen segmentation and activate customer data across every stage of the customer journey Learn More Learn More" [ref=e332] [cursor=pointer]:
+              - /url: /customer-data-management/
+              - generic [ref=e335]:
+                - heading "CDP" [level=3] [ref=e337]:
+                  - img [ref=e339]
+                  - generic [ref=e341]: CDP
+                - paragraph [ref=e343]: Get a 360 view of customers to sharpen segmentation and activate customer data across every stage of the customer journey
+                - generic [ref=e344]:
+                  - generic [ref=e345]: Learn More Learn More
+                  - img [ref=e347]
+          - group "8 / 15" [ref=e350]:
+            - link "Personalization Great experiences happen when you know your customers inside out. Combine the power of unified customer date and Sirius AI™ Learn More Learn More" [ref=e351] [cursor=pointer]:
+              - /url: /ai-personalization/
+              - generic [ref=e354]:
+                - heading "Personalization" [level=3] [ref=e356]:
+                  - img [ref=e358]
+                  - generic [ref=e363]: Personalization
+                - paragraph [ref=e365]: Great experiences happen when you know your customers inside out. Combine the power of unified customer date and Sirius AI™
+                - generic [ref=e366]:
+                  - generic [ref=e367]: Learn More Learn More
+                  - img [ref=e369]
+          - group "9 / 15" [ref=e372]:
+            - link "Journey Orchestration Orchestrate customer journeys across every touchpoint and channel Learn More Learn More" [ref=e373] [cursor=pointer]:
+              - /url: /customer-journey/orchestration/
+              - generic [ref=e376]:
+                - heading "Journey Orchestration" [level=3] [ref=e378]:
+                  - img [ref=e380]
+                  - generic [ref=e390]: Journey Orchestration
+                - paragraph [ref=e392]: Orchestrate customer journeys across every touchpoint and channel
+                - generic [ref=e393]:
+                  - generic [ref=e394]: Learn More Learn More
+                  - img [ref=e396]
+          - group "10 / 15" [ref=e399]:
+            - link "Reporting and Insights Make smarter decisions, faster. Build impactful campaigns and learn what's working with real-time insights and detailed performance reports Learn More Learn More" [ref=e400] [cursor=pointer]:
+              - /url: /reporting-analytics/
+              - generic [ref=e403]:
+                - heading "Reporting and Insights" [level=3] [ref=e405]:
+                  - img [ref=e407]
+                  - generic [ref=e410]: Reporting and Insights
+                - paragraph [ref=e412]: Make smarter decisions, faster. Build impactful campaigns and learn what's working with real-time insights and detailed performance reports
+                - generic [ref=e413]:
+                  - generic [ref=e414]: Learn More Learn More
+                  - img [ref=e416]
+          - group "11 / 15" [ref=e419]:
+            - link "AI Leverage the combined power of Agentic AI, Generative AI, and Predictive AI with our AI-native capabilities Learn More Learn More" [ref=e420] [cursor=pointer]:
+              - /url: /ai-overview/
+              - generic [ref=e423]:
+                - heading "AI" [level=3] [ref=e425]:
+                  - img [ref=e427]
+                  - generic [ref=e431]: AI
+                - paragraph [ref=e433]: Leverage the combined power of Agentic AI, Generative AI, and Predictive AI with our AI-native capabilities
+                - generic [ref=e434]:
+                  - generic [ref=e435]: Learn More Learn More
+                  - img [ref=e437]
+          - group "12 / 15" [ref=e440]:
+            - link "CDP Get a 360 view of customers to sharpen segmentation and activate customer data across every stage of the customer journey Learn More Learn More" [ref=e441] [cursor=pointer]:
+              - /url: /customer-data-management/
+              - generic [ref=e444]:
+                - heading "CDP" [level=3] [ref=e446]:
+                  - img [ref=e448]
+                  - generic [ref=e450]: CDP
+                - paragraph [ref=e452]: Get a 360 view of customers to sharpen segmentation and activate customer data across every stage of the customer journey
+                - generic [ref=e453]:
+                  - generic [ref=e454]: Learn More Learn More
+                  - img [ref=e456]
+          - group "13 / 15" [ref=e459]:
+            - link "Personalization Great experiences happen when you know your customers inside out. Combine the power of unified customer date and Sirius AI™ Learn More Learn More" [ref=e460] [cursor=pointer]:
+              - /url: /ai-personalization/
+              - generic [ref=e463]:
+                - heading "Personalization" [level=3] [ref=e465]:
+                  - img [ref=e467]
+                  - generic [ref=e472]: Personalization
+                - paragraph [ref=e474]: Great experiences happen when you know your customers inside out. Combine the power of unified customer date and Sirius AI™
+                - generic [ref=e475]:
+                  - generic [ref=e476]: Learn More Learn More
+                  - img [ref=e478]
+          - group "14 / 15" [ref=e481]:
+            - link "Journey Orchestration Orchestrate customer journeys across every touchpoint and channel Learn More Learn More" [ref=e482] [cursor=pointer]:
+              - /url: /customer-journey/orchestration/
+              - generic [ref=e485]:
+                - heading "Journey Orchestration" [level=3] [ref=e487]:
+                  - img [ref=e489]
+                  - generic [ref=e499]: Journey Orchestration
+                - paragraph [ref=e501]: Orchestrate customer journeys across every touchpoint and channel
+                - generic [ref=e502]:
+                  - generic [ref=e503]: Learn More Learn More
+                  - img [ref=e505]
+          - group "15 / 15" [ref=e508]:
+            - link "Reporting and Insights Make smarter decisions, faster. Build impactful campaigns and learn what's working with real-time insights and detailed performance reports Learn More Learn More" [ref=e509] [cursor=pointer]:
+              - /url: /reporting-analytics/
+              - generic [ref=e512]:
+                - heading "Reporting and Insights" [level=3] [ref=e514]:
+                  - img [ref=e516]
+                  - generic [ref=e519]: Reporting and Insights
+                - paragraph [ref=e521]: Make smarter decisions, faster. Build impactful campaigns and learn what's working with real-time insights and detailed performance reports
+                - generic [ref=e522]:
+                  - generic [ref=e523]: Learn More Learn More
+                  - img [ref=e525]
+    - generic [ref=e531]:
+      - generic [ref=e532]:
+        - heading "Meet Sirius AI™ The most complete AI solution for customer engagement" [level=2] [ref=e534]:
+          - generic [ref=e535]: Meet Sirius AI™
+          - text: The most complete AI solution for customer engagement
+        - paragraph [ref=e537]: Agentic AI. Generative AI. Predictive AI.
+      - generic [ref=e538]:
+        - generic [ref=e539]:
+          - generic [ref=e540] [cursor=pointer]:
+            - heading "AGENTIC AI" [level=4] [ref=e543]
+            - heading "Autonomous agents for superior customer engagement" [level=3] [ref=e545]
+            - generic:
+              - paragraph [ref=e547]: Agent One™ brings together purpose-built AI agents to help you deliver superior customer engagement through emotionally resonant conversations and autonomous decision-making.
+              - link "Explore Agent One Explore Agent One" [ref=e549]:
+                - /url: /ai-overview/
+                - text: Explore Agent One
+                - generic [ref=e550]: Explore Agent One
+                - img [ref=e552]
+          - generic [ref=e555] [cursor=pointer]:
+            - heading "GENERATIVE AI" [level=4] [ref=e558]
+            - heading "Put your marketing on autopilot with Sirius AI™" [level=3] [ref=e560]
+            - generic:
+              - paragraph [ref=e562]: Improve targeting precision using AI-powered predictive segments in real time to boost the relevance of every interaction
+              - link "Explore Agent One Explore Agent One" [ref=e564]:
+                - /url: /ai-overview/
+                - text: Explore Agent One
+                - generic [ref=e565]: Explore Agent One
+                - img [ref=e567]
+          - generic [ref=e570] [cursor=pointer]:
+            - heading "PREDICTIVE AI" [level=4] [ref=e573]
+            - heading "Maximize impact with AI-powered precision" [level=3] [ref=e575]
+            - generic:
+              - paragraph [ref=e577]: Combine data from online and offline sources, like your CRM, POS, and contact centers, to segment users based on real-time events and rule-based triggers.
+              - link "Explore Agent One Explore Agent One" [ref=e579]:
+                - /url: /ai-overview/
+                - text: Explore Agent One
+                - generic [ref=e580]: Explore Agent One
+                - img [ref=e582]
+        - generic [ref=e587]:
+          - img [ref=e592]
+          - img [ref=e617]
+          - img [ref=e649]
+    - generic [ref=e753]:
+      - generic [ref=e754]:
+        - heading "Unmatched channel breadth for unstoppable reach" [level=2] [ref=e756]:
+          - generic [ref=e757]: Unmatched channel breadth
+          - text: for unstoppable reach
+        - paragraph [ref=e759]: From SMS to WhatsApp, Email to Search, engage your customers wherever and however they choose.
+      - generic [ref=e763]:
+        - generic [ref=e764]:
+          - group "1 / 9" [ref=e765]:
+            - generic [ref=e766]:
+              - img [ref=e769]
+              - heading "SMS and RCS" [level=3] [ref=e773]
+              - paragraph [ref=e775]: Connect and convert with SMS and RCS messages for any industry or use case.
+              - link "Learn More Learn More" [ref=e777] [cursor=pointer]:
+                - /url: /channels/sms/
+                - text: Learn More
+                - generic [ref=e778]: Learn More
+                - img [ref=e780]
+          - group "2 / 9" [ref=e783]:
+            - generic [ref=e784]:
+              - img [ref=e787]
+              - heading "Web" [level=3] [ref=e791]
+              - paragraph [ref=e793]: Create unique experiences for each visitor on any device, tailoring every element with data and AI to boost engagement and revenue.
+          - group "3 / 9" [ref=e794]:
+            - generic [ref=e795]:
+              - img [ref=e798]
+              - heading "Site Search" [level=3] [ref=e802]
+              - paragraph [ref=e804]: Help every user find exactly what they're looking for and boost product discovery with AI-powered instant search recommendations.
+        - generic [ref=e805]:
+          - group "4 / 9" [ref=e806]:
+            - generic [ref=e807]:
+              - img [ref=e810]
+              - heading "Email" [level=3] [ref=e813]
+              - paragraph [ref=e815]: Craft immersive emails that stand out with real-time data, AI, and dynamic content to boost performance.
+          - group "5 / 9" [ref=e816]:
+            - generic [ref=e817]:
+              - img [ref=e820]
+              - heading "Mobile App" [level=3] [ref=e823]
+              - paragraph [ref=e825]: Deliver tailored in-app experiences that boost stickiness, enhance discovery, and drive conversations & CLTV at scale.
+              - link "Learn More Learn More" [ref=e827] [cursor=pointer]:
+                - /url: /channels/app/
+                - text: Learn More
+                - generic [ref=e828]: Learn More
+                - img [ref=e830]
+          - group "6 / 9" [ref=e833]:
+            - generic [ref=e834]:
+              - img [ref=e837]
+              - heading "InStory" [level=3] [ref=e840]
+              - paragraph [ref=e842]: Increase mobile product discovery with thumbnail to full-screen experiences.
+        - generic [ref=e843]:
+          - group "7 / 9" [ref=e844]:
+            - generic [ref=e845]:
+              - img [ref=e848]
+              - heading "WhatsApp" [level=3] [ref=e852]
+              - paragraph [ref=e854]: "Deliver end-to-end conversational experiences in the #1 messaging app."
+              - link "Learn More Learn More" [ref=e856] [cursor=pointer]:
+                - /url: /channels/whatsapp/
+                - text: Learn More
+                - generic [ref=e857]: Learn More
+                - img [ref=e859]
+          - group "8 / 9" [ref=e862]:
+            - generic [ref=e863]:
+              - img [ref=e866]
+              - heading "Push Notifications" [level=3] [ref=e870]
+              - paragraph [ref=e872]: Grab attention with rich push notifications that increase user engagement.
+          - group "9 / 9" [ref=e873]:
+            - generic [ref=e874]:
+              - img [ref=e877]
+              - heading "Conversational CX" [level=3] [ref=e880]
+              - paragraph [ref=e882]: Engage consumers in two-way conversations across channels including marketing, commerce, and support.
+    - generic [ref=e887]:
+      - generic [ref=e888]:
+        - heading "What brands achieve with Insider One" [level=2] [ref=e890]
+        - paragraph [ref=e892]: 2,000+ world-leading brands trust Insider One to reach their peak potential and be unstoppable in customer engagement. Explore success stories.
+        - link "See all case studies See all case studies" [ref=e894] [cursor=pointer]:
+          - /url: /case-studies
+          - generic [ref=e895]: See all case studies See all case studies
+          - img [ref=e897]
+      - generic [ref=e904] [cursor=pointer]:
+        - generic [ref=e905]:
+          - link "Read case study" [ref=e907]:
+            - /url: /case-studies/vodafone
+            - generic [ref=e908]: Read case study
+            - img [ref=e910]
+          - generic [ref=e913]:
+            - generic [ref=e914]: 6x
+            - generic [ref=e915]: ROI
+        - generic [ref=e916]:
+          - paragraph [ref=e919]: "\"We've managed to achieve 6X ROI from the [platform] already. Insider One has become so much more than a technology partner for us. They own our growth targets like their own and always share best practices and industry know-how…”"
+          - generic [ref=e920]: Group Head of Digital Marketing and Ecommerce
+    - generic [ref=e948]:
+      - generic [ref=e949]:
+        - heading "Loved by brands, recognized by analysts" [level=2] [ref=e951]
+        - paragraph [ref=e953]:
+          - text: "The only vendor ranked #1 in every area marketing teams care about,"
+          - text: from CDP to personalization to journey orchestration, all in one consolidated solution.
+      - generic [ref=e954]:
+        - generic [ref=e956]:
+          - link "Gartner MQ Gartner MQ":
+            - /url: javascript:;
+          - link "Gartner VOC MMH Gartner VOC MMH" [ref=e957] [cursor=pointer]:
+            - /url: javascript:;
+          - link "Gartner VOC Pers. Gartner VOC Pers." [ref=e958] [cursor=pointer]:
+            - /url: javascript:;
+          - link "Forrester Wave Forrester Wave" [ref=e959] [cursor=pointer]:
+            - /url: javascript:;
+          - link "IDC Omnichannel IDC Omnichannel" [ref=e960] [cursor=pointer]:
+            - /url: javascript:;
+          - link "IDC AI IDC AI" [ref=e961] [cursor=pointer]:
+            - /url: javascript:;
+          - link "G2 G2" [ref=e962] [cursor=pointer]:
+            - /url: javascript:;
+        - generic [ref=e965]:
+          - group "1 / 7" [ref=e966]:
+            - generic [ref=e968]:
+              - generic [ref=e970]:
+                - paragraph [ref=e972]: Insider One named a 2026 Gartner® Magic Quadrant™ Leader for Personalization Engines
+                - link "Find out more Find out more" [ref=e974] [cursor=pointer]:
+                  - /url: /gartner-magic-quadrant-2026-personalization-engines/
+                  - generic [ref=e975]: Find out more Find out more
+                  - img [ref=e977]
+              - generic [ref=e980]:
+                - link "Marketing 3.96/5.0" [ref=e981] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e982]: Marketing
+                  - generic [ref=e983]: 3.96/5.0
+                - link "Digital Commerce 4.07/5.0" [ref=e984] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e985]: Digital Commerce
+                  - generic [ref=e986]: 4.07/5.0
+                - link "Services and Support 3.7/5.0" [ref=e987] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e988]: Services and Support
+                  - generic [ref=e989]: 3.7/5.0
+          - group "2 / 7" [ref=e992]:
+            - generic [ref=e994]:
+              - generic [ref=e996]:
+                - paragraph [ref=e998]: Insider One Recognized as a 2025 Gartner Peer Insights™ Customers’ Choice for Multichannel Marketing Hubs
+                - link "Access the Report Access the Report" [ref=e1000] [cursor=pointer]:
+                  - /url: /gartner-customers-choice-multichannel-marketing-hubs-2025/
+                  - generic [ref=e1001]: Access the Report Access the Report
+                  - img [ref=e1003]
+              - generic [ref=e1006]:
+                - link "Product Capabilities 4.9/5.0" [ref=e1007] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1008]: Product Capabilities
+                  - generic [ref=e1009]: 4.9/5.0
+                - link "Sales Experience 4.9/5.0" [ref=e1010] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1011]: Sales Experience
+                  - generic [ref=e1012]: 4.9/5.0
+                - link "Deployment Experience 4.8/5.0" [ref=e1013] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1014]: Deployment Experience
+                  - generic [ref=e1015]: 4.8/5.0
+                - link "Support Experience 4.9/5.0" [ref=e1016] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1017]: Support Experience
+                  - generic [ref=e1018]: 4.9/5.0
+          - group "3 / 7" [ref=e1021]:
+            - generic [ref=e1023]:
+              - paragraph [ref=e1027]: Insider One Recognized as a Gartner Peer Insights™ Customers’ Choice for Personalization Engines ‘25
+              - generic [ref=e1028]:
+                - link "Overall Rating 4.8/5.0" [ref=e1029] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1030]: Overall Rating
+                  - generic [ref=e1031]: 4.8/5.0
+                - link "Support Experience 4.9/5.0" [ref=e1032] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1033]: Support Experience
+                  - generic [ref=e1034]: 4.9/5.0
+                - link "Sales Experience 4.7/5.0" [ref=e1035] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1036]: Sales Experience
+                  - generic [ref=e1037]: 4.7/5.0
+                - link "Willingness to Recommend 100/100" [ref=e1038] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1039]: Willingness to Recommend
+                  - generic [ref=e1040]: 100/100
+          - group "4 / 7" [ref=e1043]:
+            - generic [ref=e1045]:
+              - generic [ref=e1047]:
+                - paragraph [ref=e1049]: "Insider One recognized as a leader in The Forrester Wave: Cross-Channel Campaign Management (Independent Platforms)"
+                - link "Access the Report Access the Report" [ref=e1051] [cursor=pointer]:
+                  - /url: /forrester-cross-channel-campaign-management-2021/
+                  - generic [ref=e1052]: Access the Report Access the Report
+                  - img [ref=e1054]
+              - generic [ref=e1057]:
+                - link "Personalization" [ref=e1058] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1059]: Personalization
+                - link "Innovation Strategy" [ref=e1060] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1061]: Innovation Strategy
+                - link "Platform Architecture" [ref=e1062] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1063]: Platform Architecture
+                - link "Predictive Analytics" [ref=e1064] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1065]: Predictive Analytics
+                - link "Machine Learning" [ref=e1066] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1067]: Machine Learning
+          - group "5 / 7" [ref=e1070]:
+            - generic [ref=e1072]:
+              - generic [ref=e1074]:
+                - paragraph [ref=e1076]: Insider One named a leader in the IDC MarketScape for Worldwide Omnichannel Marketing Platforms
+                - link "Access the Report Access the Report" [ref=e1078] [cursor=pointer]:
+                  - /url: /leader-in-idc-omnichannel-marketing-platforms-2023/
+                  - generic [ref=e1079]: Access the Report Access the Report
+                  - img [ref=e1081]
+              - generic [ref=e1084]:
+                - link "Personalization" [ref=e1085] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1086]: Personalization
+                - link "Channel Breadth" [ref=e1087] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1088]: Channel Breadth
+                - link "AI / Machine Learning" [ref=e1089] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1090]: AI / Machine Learning
+          - group "6 / 7" [ref=e1093]:
+            - generic [ref=e1095]:
+              - generic [ref=e1097]:
+                - paragraph [ref=e1099]: "Insder One is a Leader in the IDC MarketScape: Worldwide AI-Enabled Marketing Platforms for Enterprise Companies 2025"
+                - link "Access the Report Access the Report" [ref=e1101] [cursor=pointer]:
+                  - /url: /leader-in-idc-ai-enabled-marketing-platforms-2025/
+                  - generic [ref=e1102]: Access the Report Access the Report
+                  - img [ref=e1104]
+              - generic [ref=e1107]:
+                - link "AI" [ref=e1108] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1109]: AI
+                - link "Journey Orchestration" [ref=e1110] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1111]: Journey Orchestration
+                - link "Unifying Customer Data" [ref=e1112] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1113]: Unifying Customer Data
+          - group "7 / 7" [ref=e1116]:
+            - generic [ref=e1118]:
+              - generic [ref=e1120]:
+                - paragraph [ref=e1122]: "Insider One named as the #1 Leader across 11 categories in G2 Winter’26 reports"
+                - link "Find out more Find out more" [ref=e1124] [cursor=pointer]:
+                  - /url: /g2/
+                  - generic [ref=e1125]: Find out more Find out more
+                  - img [ref=e1127]
+              - generic [ref=e1130]:
+                - link "Personalization Software" [ref=e1131] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1132]: Personalization Software
+                - link "CDP" [ref=e1133] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1134]: CDP
+                - link "Mobile Marketing" [ref=e1135] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1136]: Mobile Marketing
+                - link "SMS Marketing" [ref=e1137] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1138]: SMS Marketing
+                - link "WhatsApp Marketing" [ref=e1139] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1140]: WhatsApp Marketing
+                - link "6 more categories" [ref=e1141] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e1142]: 6 more categories
+    - generic [ref=e1149]:
+      - heading "Integrate Seamlessly" [level=2] [ref=e1151]:
+        - generic [ref=e1152]: Integrate
+        - generic [ref=e1153]: Seamlessly
+      - paragraph [ref=e1155]: Connect everything, bring all your data, systems, and tools together with 100+ seamless integrations.
+      - link "Explore Integrations Explore Integrations" [ref=e1157] [cursor=pointer]:
+        - /url: /integrations/
+        - text: Explore Integrations Explore Integrations
+        - img [ref=e1159]
+    - generic [ref=e1165]:
+      - generic [ref=e1166]:
+        - heading "Explore Resources" [level=2] [ref=e1168]:
+          - generic [ref=e1169]: Explore
+          - generic [ref=e1170]: Resources
+        - generic [ref=e1171]:
+          - button "Previous slide" [disabled] [ref=e1172]:
+            - img [ref=e1174]
+          - button "Next slide" [ref=e1176] [cursor=pointer]:
+            - img [ref=e1178]
+      - generic [ref=e1182]:
+        - group "1 / 7" [ref=e1183]:
+          - link "Interactive Platform Tour Take a self-guided tour of Insider One, with 80+ demos and use cases. No forms. No delays." [ref=e1185] [cursor=pointer]:
+            - /url: https://insiderone.com/product-demo-hub/
+            - generic [ref=e1187]:
+              - heading "Interactive Platform Tour" [level=3] [ref=e1189]
+              - paragraph [ref=e1191]: Take a self-guided tour of Insider One, with 80+ demos and use cases. No forms. No delays.
+        - group "2 / 7" [ref=e1192]:
+          - link "Case Studies See how the world's leading brands grow faster with Insider One. Explore real results, and the stories behind them." [ref=e1194] [cursor=pointer]:
+            - /url: https://insiderone.com/resources/?asset-type=case-studies/
+            - generic [ref=e1196]:
+              - heading "Case Studies" [level=3] [ref=e1198]
+              - paragraph [ref=e1200]: See how the world's leading brands grow faster with Insider One. Explore real results, and the stories behind them.
+        - group "3 / 7" [ref=e1201]:
+          - link "Blog News, insights, and ideas to inspire, inform, and help you reach your peak potential and become unstoppable." [ref=e1203] [cursor=pointer]:
+            - /url: https://insiderone.com/blog/
+            - generic [ref=e1205]:
+              - heading "Blog" [level=3] [ref=e1207]
+              - paragraph [ref=e1209]: News, insights, and ideas to inspire, inform, and help you reach your peak potential and become unstoppable.
+        - group "4 / 7" [ref=e1210]:
+          - link "Ebooks & Guides Step-by-step playbooks and guides, packed with proven strategies and learnings, not theory." [ref=e1212] [cursor=pointer]:
+            - /url: https://insiderone.com/resources/?asset-type=ebook
+            - generic [ref=e1214]:
+              - heading "Ebooks & Guides" [level=3] [ref=e1216]
+              - paragraph [ref=e1218]: Step-by-step playbooks and guides, packed with proven strategies and learnings, not theory.
+        - group "5 / 7" [ref=e1219]:
+          - link "SMS Template Librarry Explore 60+ ready-to-use SMS templates, from our experts, inspired by our customers." [ref=e1221] [cursor=pointer]:
+            - /url: https://insiderone.com/sms-templates/
+            - generic [ref=e1223]:
+              - heading "SMS Template Librarry" [level=3] [ref=e1225]
+              - paragraph [ref=e1227]: Explore 60+ ready-to-use SMS templates, from our experts, inspired by our customers.
+        - group "6 / 7" [ref=e1228]:
+          - link "Glossary A definitive guide to the terms and acronyms that every marketer or customer engagement pro should know." [ref=e1230] [cursor=pointer]:
+            - /url: https://insiderone.com/glossary/
+            - generic [ref=e1232]:
+              - heading "Glossary" [level=3] [ref=e1234]
+              - paragraph [ref=e1236]: A definitive guide to the terms and acronyms that every marketer or customer engagement pro should know.
+        - group "7 / 7" [ref=e1237]:
+          - 'link "Whatsapp Explorer Explore 100+ real WhatsApp use cases, built for the world''s #1 messaging app, including two-way conversations." [ref=e1239] [cursor=pointer]':
+            - /url: https://insiderone.com/whatsapp-templates/
+            - generic [ref=e1241]:
+              - heading "Whatsapp Explorer" [level=3] [ref=e1243]
+              - paragraph [ref=e1245]: "Explore 100+ real WhatsApp use cases, built for the world's #1 messaging app, including two-way conversations."
+    - generic [ref=e1252]:
+      - heading "Be unstoppable with Insider One" [level=2] [ref=e1254]:
+        - generic [ref=e1255]: Be
+        - generic [ref=e1256]: unstoppable
+        - generic [ref=e1257]: with
+        - generic [ref=e1258]: Insider
+        - generic [ref=e1259]: One
+      - paragraph [ref=e1261]:
+        - text: You’ve seen the results. Now it’s your turn. Fill out your details,
+        - text: and one of our growth experts will be in touch.
+      - generic [ref=e1263]:
+        - textbox "Unlock your peak potential Unlock your peak potential" [ref=e1264]:
+          - /placeholder: Enter your business email*
+        - img
+        - generic [ref=e1265]:
+          - generic [ref=e1266]: Unlock your peak potential
+          - paragraph [ref=e1267]: Unlock your peak potential
+        - button "Get a demo Get a demo" [ref=e1268] [cursor=pointer]:
+          - generic [ref=e1269]: Get a demo
+          - generic [ref=e1270]:
+            - img
+          - text: Get a demo
+  - contentinfo [ref=e1271]:
+    - generic [ref=e1274]:
+      - generic [ref=e1275]:
+        - generic [ref=e1277]:
+          - link [ref=e1278] [cursor=pointer]:
+            - /url: https://www.g2.com/products/insider/reviews?utm_source=rewards-badge
+          - link [ref=e1279] [cursor=pointer]:
+            - /url: https://www.g2.com/products/insider/reviews?utm_source=rewards-badge
+          - link [ref=e1280] [cursor=pointer]:
+            - /url: https://www.g2.com/products/insider/reviews?utm_source=rewards-badge
+          - link [ref=e1281] [cursor=pointer]:
+            - /url: https://insiderone.com/iso-270012013-information-safety-management-system-certificate/
+          - link [ref=e1282] [cursor=pointer]:
+            - /url: https://www.eprivacy.eu/fileadmin/Redakteur/PDF/Zertifikate/20230203_eps_certificate_Insider.pdf
+          - link [ref=e1284] [cursor=pointer]:
+            - /url: https://cloudsecurityalliance.org/star/registry/insider-sg-pte-ltd
+          - link [ref=e1285] [cursor=pointer]:
+            - /url: https://insiderone.com/soc-2-examination-for-insider-growth-management-platform/
+        - generic [ref=e1287]:
+          - heading "Join our community of 200K marketing and customer engagement professionals." [level=3] [ref=e1289]
+          - generic [ref=e1292]:
+            - group [ref=e1293]:
+              - textbox "Business Email*" [ref=e1296]:
+                - /placeholder: Business Email
+              - combobox "Industry*" [ref=e1301] [cursor=pointer]:
+                - textbox "Industry*" [ref=e1302]
+            - button "Submit" [ref=e1305]
+          - paragraph [ref=e1307]:
+            - text: Please note that we will treat your data with respect, for further details on this you can check our
+            - link "Privacy Policy" [ref=e1308] [cursor=pointer]:
+              - /url: /privacy-policy/
+        - generic [ref=e1310]:
+          - generic [ref=e1311]:
+            - generic [ref=e1312]:
+              - heading "PLATFORM" [level=3] [ref=e1314]
+              - link "Platform Overview Platform Overview" [ref=e1316] [cursor=pointer]:
+                - /url: /platform/
+            - generic [ref=e1317]:
+              - heading "CAPABILITIES" [level=3] [ref=e1319]
+              - generic [ref=e1320]:
+                - link "Customer Data Management Customer Data Management" [ref=e1321] [cursor=pointer]:
+                  - /url: /customer-data-management/
+                - link "Insider One AI Insider One AI" [ref=e1322] [cursor=pointer]:
+                  - /url: /ai-overview/
+                - link "Personalization Personalization" [ref=e1323] [cursor=pointer]:
+                  - /url: /ai-personalization/
+                - link "Journey Orchestration Journey Orchestration" [ref=e1324] [cursor=pointer]:
+                  - /url: /customer-journey/orchestration/
+                - link "Reporting & Data Reporting & Data" [ref=e1325] [cursor=pointer]:
+                  - /url: /reporting-analytics/
+                - link "Behavioral Analytics Behavioral Analytics" [ref=e1326] [cursor=pointer]:
+                  - /url: /behavioral-analytics/
+          - generic [ref=e1328]:
+            - heading "CHANNELS" [level=3] [ref=e1330]
+            - generic [ref=e1331]:
+              - link "Web Web" [ref=e1332] [cursor=pointer]:
+                - /url: /channels/web/
+              - link "Email Email" [ref=e1333] [cursor=pointer]:
+                - /url: /channels/email/
+              - link "Site Search Site Search" [ref=e1334] [cursor=pointer]:
+                - /url: /eureka-search/
+              - link "Conversational CX Conversational CX" [ref=e1335] [cursor=pointer]:
+                - /url: /conversational-cx/
+              - link "WhatsApp WhatsApp" [ref=e1336] [cursor=pointer]:
+                - /url: /channels/whatsapp/
+              - link "Web Push Web Push" [ref=e1337] [cursor=pointer]:
+                - /url: /channels/web-push/
+              - link "InStory InStory" [ref=e1338] [cursor=pointer]:
+                - /url: /instory-product-discovery-solution/
+              - link "App App" [ref=e1339] [cursor=pointer]:
+                - /url: /channels/app/
+              - link "SMS & RCS SMS & RCS" [ref=e1340] [cursor=pointer]:
+                - /url: /channels/sms/
+          - generic [ref=e1342]:
+            - heading "INDUSTRIES" [level=3] [ref=e1344]
+            - generic [ref=e1345]:
+              - link "Retail & Ecommerce Retail & Ecommerce" [ref=e1346] [cursor=pointer]:
+                - /url: /industries/retail/
+              - link "Beauty & Cosmetics Beauty & Cosmetics" [ref=e1347] [cursor=pointer]:
+                - /url: /beauty-cosmetics/
+              - link "Automotive Automotive" [ref=e1348] [cursor=pointer]:
+                - /url: /industries/automotive/
+              - link "Financial Services Financial Services" [ref=e1349] [cursor=pointer]:
+                - /url: /industries/finance/
+              - link "Travel & Hospitality Travel & Hospitality" [ref=e1350] [cursor=pointer]:
+                - /url: /industries/travel/
+              - link "Telecommunications Telecommunications" [ref=e1351] [cursor=pointer]:
+                - /url: /industries/telecom/
+          - generic [ref=e1353]:
+            - heading "RESOURCES" [level=3] [ref=e1355]
+            - generic [ref=e1356]:
+              - link "Success Stories Success Stories" [ref=e1357] [cursor=pointer]:
+                - /url: /case-studies
+              - link "Ebooks Ebooks" [ref=e1358] [cursor=pointer]:
+                - /url: /ebook
+              - link "Glossary Glossary" [ref=e1359] [cursor=pointer]:
+                - /url: /glossary
+              - link "Blog Blog" [ref=e1360] [cursor=pointer]:
+                - /url: /blog
+              - link "Interactive Platform Tour Interactive Platform Tour" [ref=e1361] [cursor=pointer]:
+                - /url: /product-demo-hub/
+              - link "WhatsApp Explorer WhatsApp Explorer" [ref=e1362] [cursor=pointer]:
+                - /url: /whatsapp-templates/
+              - link "SMS Template Library SMS Template Library" [ref=e1363] [cursor=pointer]:
+                - /url: /sms-templates/
+          - generic [ref=e1365]:
+            - heading "COMPANY" [level=3] [ref=e1367]
+            - generic [ref=e1368]:
+              - link "About us About us" [ref=e1369] [cursor=pointer]:
+                - /url: /about-us/
+              - link "Partners Partners" [ref=e1370] [cursor=pointer]:
+                - /url: /partners/
+              - link "Newsroom Newsroom" [ref=e1371] [cursor=pointer]:
+                - /url: /newsroom/
+              - link "Integrations Integrations" [ref=e1372] [cursor=pointer]:
+                - /url: /integrations/
+              - link "Contact us Contact us" [ref=e1373] [cursor=pointer]:
+                - /url: /contact-us/
+              - link "We're hiring We're hiring" [ref=e1374] [cursor=pointer]:
+                - /url: /careers/
+          - generic [ref=e1376]:
+            - heading "WHY INSIDER ONE" [level=3] [ref=e1378]
+            - generic [ref=e1379]:
+              - link "The Insider One Difference The Insider One Difference" [ref=e1380] [cursor=pointer]:
+                - /url: /why-insiderone/
+              - link "Switch to Insider One Switch to Insider One" [ref=e1381] [cursor=pointer]:
+                - /url: /insiderone-switch/
+              - link "Join the $0 Migration Movement™ Join the $0 Migration Movement™" [ref=e1382] [cursor=pointer]:
+                - /url: https://insiderone.com/the-zero-dollar-migration-movement/
+              - link "Compare Vendors Compare Vendors" [ref=e1383] [cursor=pointer]:
+                - /url: /compare-insiderone/
+              - link "Insider One vs Bloomreach Insider One vs Bloomreach" [ref=e1384] [cursor=pointer]:
+                - /url: /compare-insiderone/#insiderone-vs-bloomreach
+              - link "Insider One vs Braze Insider One vs Braze" [ref=e1385] [cursor=pointer]:
+                - /url: /compare-insiderone/#insiderone-vs-braze
+              - link "Insider One vs Salesforce Insider One vs Salesforce" [ref=e1386] [cursor=pointer]:
+                - /url: /compare-insiderone/#insiderone-vs-salesforce
+              - link "Insider One vs Moengage Insider One vs Moengage" [ref=e1387] [cursor=pointer]:
+                - /url: /compare-insiderone/#insiderone-vs-moengage
+        - generic [ref=e1391]:
+          - heading "ESSENTIAL GUIDES" [level=3] [ref=e1393]
+          - generic [ref=e1394]:
+            - link "Enterprise CDP Enterprise CDP" [ref=e1395] [cursor=pointer]:
+              - /url: /enterprise-cdp/
+            - link "Best Ecommerce Personalization Software Best Ecommerce Personalization Software" [ref=e1396] [cursor=pointer]:
+              - /url: /ecommerce-personalization-software/
+            - link "Journey Orchestration Platforms Journey Orchestration Platforms" [ref=e1397] [cursor=pointer]:
+              - /url: /journey-orchestration-platforms/
+            - link "Best Customer Data Platform Best Customer Data Platform" [ref=e1398] [cursor=pointer]:
+              - /url: /best-customer-data-platform/
+            - link "Marketing Automation Platforms Marketing Automation Platforms" [ref=e1399] [cursor=pointer]:
+              - /url: /marketing-automation-platforms/
+            - link "Best Email Marketing Software Best Email Marketing Software" [ref=e1400] [cursor=pointer]:
+              - /url: /best-email-marketing-software/
+            - link "Customer Data Integration Customer Data Integration" [ref=e1401] [cursor=pointer]:
+              - /url: /customer-data-integration/
+            - link "Cross-Channel Marketing Cross-Channel Marketing" [ref=e1402] [cursor=pointer]:
+              - /url: /cross-channel-marketing/
+            - link "Customer Engagement Platform Customer Engagement Platform" [ref=e1403] [cursor=pointer]:
+              - /url: /customer-engagement-platforms/
+            - link "Whatsapp Marketing Software Whatsapp Marketing Software" [ref=e1404] [cursor=pointer]:
+              - /url: /whatsapp-marketing-software/
+        - link [ref=e1407] [cursor=pointer]:
+          - /url: https://insiderone.com
+        - generic [ref=e1409]:
+          - paragraph [ref=e1411]: © 2026 Insider One. All rights reserved.
+          - generic [ref=e1412]:
+            - link [ref=e1413] [cursor=pointer]:
+              - /url: https://www.facebook.com/insideronehq/
+            - link [ref=e1414] [cursor=pointer]:
+              - /url: https://x.com/insideronehq
+            - link [ref=e1415] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/insiderone/
+            - link [ref=e1416] [cursor=pointer]:
+              - /url: https://www.youtube.com/@InsiderOneHQ
+            - link [ref=e1417] [cursor=pointer]:
+              - /url: https://www.instagram.com/insideronehq/
+          - generic [ref=e1418]:
+            - link "Privacy Policy" [ref=e1419] [cursor=pointer]:
+              - /url: /privacy-policy/
+            - link "Terms of Use" [ref=e1420] [cursor=pointer]:
+              - /url: /terms-of-use/
+            - link "Security" [ref=e1421] [cursor=pointer]:
+              - /url: /security/
+            - link "Legal" [ref=e1422] [cursor=pointer]:
+              - /url: /legal/
+            - link "Manage consent" [ref=e1423] [cursor=pointer]:
+              - /url: javascript:void(0);
+      - img [ref=e1426]
+```

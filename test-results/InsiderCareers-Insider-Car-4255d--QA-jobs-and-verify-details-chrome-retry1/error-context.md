@@ -1,0 +1,1068 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - navigation [ref=e6]:
+        - link "Partners Partners" [ref=e7] [cursor=pointer]:
+          - /url: /partners
+        - link "Insider One Academy Insider One Academy" [ref=e8] [cursor=pointer]:
+          - /url: https://academy.useinsider.com/
+        - link "Help Center Help Center" [ref=e9] [cursor=pointer]:
+          - /url: https://useinsiderhelp.zendesk.com/hc/en-us
+        - link "Contact Us Contact Us" [ref=e10] [cursor=pointer]:
+          - /url: /contact-us
+      - generic [ref=e11]:
+        - link "Login" [ref=e12] [cursor=pointer]:
+          - /url: https://inone.useinsider.com/login
+        - generic [ref=e13]:
+          - button "English" [ref=e14] [cursor=pointer]:
+            - img [ref=e16]
+            - generic [ref=e19]: English
+            - img [ref=e21]
+          - generic:
+            - link "English":
+              - /url: https://insiderone.com/careers/
+            - link "Français":
+              - /url: https://insiderone.com/fr/careers/
+            - link "Español":
+              - /url: https://insiderone.com/es/careers/
+            - link "Português":
+              - /url: https://insiderone.com/pt/careers/
+            - link "한국어":
+              - /url: https://insiderone.com/ko/careers/
+            - link "繁體中文":
+              - /url: https://insiderone.com/zh-hant/careers/
+    - generic [ref=e24]:
+      - link [ref=e26] [cursor=pointer]:
+        - /url: https://insiderone.com
+        - img [ref=e28]
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - text: Home
+          - generic [ref=e42]:
+            - button "Platform Platform" [ref=e43] [cursor=pointer]:
+              - text: Platform
+              - img [ref=e45]
+              - text: Platform
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - heading "OVERVIEW" [level=3]
+                    - list:
+                      - listitem:
+                        - link "Platform Overview Platform Overview Explore Insider One, everything you need, nothing you don’t, all in one place Explore Insider One, everything you need, nothing you don’t, all in one place":
+                          - /url: /platform/
+                          - generic:
+                            - generic:
+                              - img
+                              - img
+                            - text: Platform Overview Platform Overview
+                          - paragraph: Explore Insider One, everything you need, nothing you don’t, all in one place Explore Insider One, everything you need, nothing you don’t, all in one place
+                  - generic:
+                    - generic:
+                      - heading "100+ INTEGRATIONS" [level=3]
+                    - list:
+                      - listitem:
+                        - link "Integration Hub Integration Hub Connect Insider One with your entire MarTech stack, effortlessly, securely, instantly Connect Insider One with your entire MarTech stack, effortlessly, securely, instantly":
+                          - /url: /integrations/
+                          - generic:
+                            - generic:
+                              - img
+                              - img
+                            - text: Integration Hub Integration Hub
+                          - paragraph: Connect Insider One with your entire MarTech stack, effortlessly, securely, instantly Connect Insider One with your entire MarTech stack, effortlessly, securely, instantly
+                - generic:
+                  - generic:
+                    - heading "CAPABILITIES" [level=3]
+                  - list:
+                    - listitem:
+                      - link "Sirius AI™ Sirius AI™":
+                        - /url: /ai-overview/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Sirius AI™ Sirius AI™
+                    - listitem:
+                      - link "Customer Data Management Customer Data Management":
+                        - /url: /customer-data-management/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Customer Data Management Customer Data Management
+                    - listitem:
+                      - link "Personalization Personalization":
+                        - /url: /ai-personalization/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Personalization Personalization
+                    - listitem:
+                      - link "Journey Orchestration Journey Orchestration":
+                        - /url: /customer-journey/orchestration/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Journey Orchestration Journey Orchestration
+                    - listitem:
+                      - link "Reporting & Data Reporting & Data":
+                        - /url: /reporting-analytics/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Reporting & Data Reporting & Data
+                    - listitem:
+                      - link "Behavioral Analytics Behavioral Analytics":
+                        - /url: /behavioral-analytics/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Behavioral Analytics Behavioral Analytics
+                - generic:
+                  - generic:
+                    - heading "CHANNELS" [level=3]
+                  - list:
+                    - listitem:
+                      - link "Web Web":
+                        - /url: /channels/web/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Web Web
+                    - listitem:
+                      - link "Email Email":
+                        - /url: /channels/email/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Email Email
+                    - listitem:
+                      - link "Site Search Site Search":
+                        - /url: /eureka-search/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Site Search Site Search
+                    - listitem:
+                      - link "Conversational CX Conversational CX":
+                        - /url: /conversational-cx/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Conversational CX Conversational CX
+                    - listitem:
+                      - link "WhatsApp WhatsApp":
+                        - /url: /channels/whatsapp/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: WhatsApp WhatsApp
+                    - listitem:
+                      - link "Web Push Web Push":
+                        - /url: /channels/web-push/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Web Push Web Push
+                    - listitem:
+                      - link "InStory InStory":
+                        - /url: /instory-product-discovery-solution/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: InStory InStory
+                    - listitem:
+                      - link "App App":
+                        - /url: /channels/app/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: App App
+                    - listitem:
+                      - link "SMS & RCS SMS & RCS":
+                        - /url: /channels/sms/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: SMS & RCS SMS & RCS
+                - generic:
+                  - generic:
+                    - heading "WHY INSIDER ONE" [level=3]
+                  - list:
+                    - listitem:
+                      - link "Join the $0 Migration Movement™ Join the $0 Migration Movement™ Migration without fear, lock‑in, or hidden costs. Migration without fear, lock‑in, or hidden costs.":
+                        - /url: https://insiderone.com/the-zero-dollar-migration-movement/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Join the $0 Migration Movement™ Join the $0 Migration Movement™
+                        - paragraph: Migration without fear, lock‑in, or hidden costs. Migration without fear, lock‑in, or hidden costs.
+                    - listitem:
+                      - link "The Insider One Difference The Insider One Difference Discover what makes us different Discover what makes us different":
+                        - /url: /why-insiderone/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: The Insider One Difference The Insider One Difference
+                        - paragraph: Discover what makes us different Discover what makes us different
+                    - listitem:
+                      - link "Compare Vendors Compare Vendors Find out how we compare to other industry players Find out how we compare to other industry players":
+                        - /url: /compare-insiderone/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Compare Vendors Compare Vendors
+                        - paragraph: Find out how we compare to other industry players Find out how we compare to other industry players
+                    - listitem:
+                      - link "Switch to Insider One Switch to Insider One Discover why world’s best-loved brands choose Insider One Discover why world’s best-loved brands choose Insider One":
+                        - /url: /insiderone-switch/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Switch to Insider One Switch to Insider One
+                        - paragraph: Discover why world’s best-loved brands choose Insider One Discover why world’s best-loved brands choose Insider One
+          - generic [ref=e47]:
+            - button "Industries Industries" [ref=e48] [cursor=pointer]:
+              - text: Industries
+              - img [ref=e50]
+              - text: Industries
+            - generic:
+              - generic:
+                - link "Success Story":
+                  - /url: /case-studies/mac-cosmetics/
+                  - list:
+                    - listitem:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Success Story
+                - generic:
+                  - list:
+                    - listitem:
+                      - link "Retail & Ecommerce Retail & Ecommerce From first click to repeat purchase, create experiences your customers will love From first click to repeat purchase, create experiences your customers will love":
+                        - /url: /industries/retail/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Retail & Ecommerce Retail & Ecommerce
+                        - paragraph: From first click to repeat purchase, create experiences your customers will love From first click to repeat purchase, create experiences your customers will love
+                    - listitem:
+                      - link "Financial Services Financial Services Build trust and loyalty with personalized experiences that increase engagement and retention Build trust and loyalty with personalized experiences that increase engagement and retention":
+                        - /url: /industries/finance/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Financial Services Financial Services
+                        - paragraph: Build trust and loyalty with personalized experiences that increase engagement and retention Build trust and loyalty with personalized experiences that increase engagement and retention
+                    - listitem:
+                      - link "Travel & Hospitality Travel & Hospitality Inspire travelers, personalize the journey, boost bookings, and drive ancillary revenue Inspire travelers, personalize the journey, boost bookings, and drive ancillary revenue":
+                        - /url: /industries/travel/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Travel & Hospitality Travel & Hospitality
+                        - paragraph: Inspire travelers, personalize the journey, boost bookings, and drive ancillary revenue Inspire travelers, personalize the journey, boost bookings, and drive ancillary revenue
+                - generic:
+                  - list:
+                    - listitem:
+                      - link "Beauty & Cosmetics Beauty & Cosmetics From skincare to self-care, engage customers with personalization, precision and style From skincare to self-care, engage customers with personalization, precision and style":
+                        - /url: /beauty-cosmetics/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Beauty & Cosmetics Beauty & Cosmetics
+                        - paragraph: From skincare to self-care, engage customers with personalization, precision and style From skincare to self-care, engage customers with personalization, precision and style
+                    - listitem:
+                      - link "Automotive Automotive Connect the digital and showroom experience to accelerate engagement, leads, and retention Connect the digital and showroom experience to accelerate engagement, leads, and retention":
+                        - /url: /industries/automotive/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Automotive Automotive
+                        - paragraph: Connect the digital and showroom experience to accelerate engagement, leads, and retention Connect the digital and showroom experience to accelerate engagement, leads, and retention
+                    - listitem:
+                      - link "Telecommunications Telecommunications Reduce churn, boost loyalty, and personalize for every customer Reduce churn, boost loyalty, and personalize for every customer":
+                        - /url: /industries/telecom/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Telecommunications Telecommunications
+                        - paragraph: Reduce churn, boost loyalty, and personalize for every customer Reduce churn, boost loyalty, and personalize for every customer
+          - link "Customers Customers" [ref=e53] [cursor=pointer]:
+            - /url: /customers/
+          - generic [ref=e54]:
+            - button "Resources Resources" [ref=e55] [cursor=pointer]:
+              - text: Resources
+              - img [ref=e57]
+              - text: Resources
+            - generic:
+              - generic:
+                - link "Interactive Platform Tour Interactive Platform Tour Explore 80+ self-guided demos, no forms, no waiting Explore 80+ self-guided demos, no forms, no waiting":
+                  - /url: /product-demo-hub/%20
+                  - list:
+                    - listitem:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Interactive Platform Tour Interactive Platform Tour
+                        - paragraph: Explore 80+ self-guided demos, no forms, no waiting Explore 80+ self-guided demos, no forms, no waiting
+                - generic:
+                  - generic:
+                    - heading "INTERACTIVE TOOLS" [level=3]
+                  - list:
+                    - text: Product Demo Hub Explore Insider One and become unstoppable. Take a self-guided tour of 80+ demos and use cases tailored to your role, goals, or industry. No forms. No delay
+                    - listitem:
+                      - link "WhatsApp Explorer WhatsApp Explorer Discover the power of WhatsApp for business Discover the power of WhatsApp for business":
+                        - /url: /whatsapp-templates/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: WhatsApp Explorer WhatsApp Explorer
+                        - paragraph: Discover the power of WhatsApp for business Discover the power of WhatsApp for business
+                    - listitem:
+                      - link "SMS Template Library SMS Template Library 60+ templates for seamless SMS marketing 60+ templates for seamless SMS marketing":
+                        - /url: /sms-templates/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: SMS Template Library SMS Template Library
+                        - paragraph: 60+ templates for seamless SMS marketing 60+ templates for seamless SMS marketing
+                    - listitem:
+                      - link "CDP Explorer CDP Explorer Learn how to put your customer data into action Learn how to put your customer data into action":
+                        - /url: /cdp-use-cases-explorer/
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: CDP Explorer CDP Explorer
+                        - paragraph: Learn how to put your customer data into action Learn how to put your customer data into action
+                - generic:
+                  - generic:
+                    - heading "OTHER RESOURCES" [level=3]
+                  - list:
+                    - listitem:
+                      - link "Case Studies Case Studies":
+                        - /url: /case-studies
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Case Studies Case Studies
+                    - listitem:
+                      - link "Blog Blog":
+                        - /url: /blog
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Blog Blog
+                    - listitem:
+                      - link "E-Books & Guides E-Books & Guides":
+                        - /url: /ebook
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: E-Books & Guides E-Books & Guides
+                    - listitem:
+                      - link "Glossary Glossary":
+                        - /url: /glossary
+                        - generic:
+                          - generic:
+                            - img
+                            - img
+                          - text: Glossary Glossary
+          - text: Glossary Glossary Glossary Glossary
+        - generic [ref=e59]:
+          - link "Platform Tour" [ref=e60] [cursor=pointer]:
+            - /url: /product-demo-hub/
+          - link "Get a demo" [ref=e61] [cursor=pointer]:
+            - /url: /request-a-demo/
+            - text: Get a demo
+            - img [ref=e63]
+    - generic [ref=e67]:
+      - link "We're a Leader in the 2026 Gartner® MQ for Personalization" [ref=e68] [cursor=pointer]:
+        - /url: https://insiderone.com/gartner-magic-quadrant-2026-personalization-engines/?ref=website-announcement
+        - text: We're a Leader in the 2026 Gartner® MQ for Personalization
+        - img [ref=e70]
+      - button [ref=e74] [cursor=pointer]:
+        - img [ref=e76]
+  - generic [ref=e80]:
+    - generic [ref=e85]:
+      - generic [ref=e87]:
+        - heading "Ready to disrupt?" [level=1] [ref=e88]
+        - generic [ref=e89]:
+          - paragraph [ref=e90]: Join a global community of builders
+          - paragraph [ref=e91]: and create your life’s work
+        - link "Explore open roles" [ref=e93] [cursor=pointer]:
+          - /url: "#open-roles"
+          - generic [ref=e94]: Explore open roles
+          - img [ref=e95]
+      - img "Ready to disrupt?" [ref=e106]
+    - generic [ref=e107]:
+      - generic [ref=e112]:
+        - img "Only the bold belong" [ref=e114]
+        - generic [ref=e116]:
+          - paragraph
+          - heading "Only the bold belong" [level=2] [ref=e117]
+          - generic [ref=e118]:
+            - paragraph [ref=e119]: We are builders at heart. We move fast. We shape categories. We refuse to settle. We challenge every assumption. We move with intention and speed. We move fast in an endless pursuit of building the future of customer engagement and AITech.
+            - paragraph [ref=e120]: Working here demands resilience and hunger. Growth is not a perk; it is the baseline. If you prefer comfort, predictability, or proven playbooks, we are not for you.
+            - paragraph [ref=e121]: If you think you’re made for this, prove it.
+          - link "Explore open roles" [ref=e123] [cursor=pointer]:
+            - /url: "#open-roles"
+            - generic [ref=e124]: Explore open roles
+            - img [ref=e125]
+      - generic [ref=e133]:
+        - heading "Our Story" [level=2] [ref=e134]
+        - generic [ref=e135]:
+          - paragraph
+          - paragraph [ref=e136]: "Insider One began with a clear mission: How to make marketing and customer engagement teams unstoppable?"
+          - paragraph [ref=e137]: From six founders and six desks, in a small home office, Insider One is now a global team of 1,500+ teammates representing over 50+ nationalities across 30+ cities. Today, Insider One is the most progressive community in technology.
+          - paragraph
+    - generic [ref=e138]:
+      - generic [ref=e142]:
+        - generic [ref=e143]:
+          - generic [ref=e144]:
+            - heading "Life at Insider One" [level=2] [ref=e146]
+            - paragraph [ref=e148]: For those who expect the unexpected. Are you ready to play bigger?
+          - generic [ref=e149]:
+            - button "Previous slide" [disabled]
+            - button "Next slide" [ref=e150] [cursor=pointer]
+        - generic [ref=e152]:
+          - group "1 / 14" [ref=e153]
+          - group "2 / 14" [ref=e156]
+          - group "3 / 14" [ref=e159]
+          - group "4 / 14" [ref=e162]
+          - group "5 / 14" [ref=e165]
+          - group "6 / 14" [ref=e168]
+          - group "7 / 14" [ref=e171]
+          - group "8 / 14" [ref=e174]
+          - group "9 / 14" [ref=e177]
+          - group "10 / 14" [ref=e180]
+          - group "11 / 14" [ref=e183]
+          - group "12 / 14" [ref=e186]
+          - group "13 / 14" [ref=e189]
+          - group "14 / 14" [ref=e192]
+      - generic [ref=e202]:
+        - paragraph
+        - heading [level=2]
+        - generic [ref=e203]:
+          - paragraph [ref=e204]:
+            - generic [ref=e205]: “We started Insider One to show the world that breakthrough product companies can come from anywhere. We have a ‘zero optionality’ mindset; we work harder, longer, and more consistently than any other player in our space. This shared mindset is an unwritten strategy that fosters true ownership, creativity, efficiency, and productivity.”
+          - paragraph [ref=e206]
+          - paragraph [ref=e207]:
+            - strong [ref=e208]: Hande Cilingir
+          - paragraph [ref=e209]: Co-Founder and CEO at Insider One
+      - generic [ref=e213]:
+        - heading "Explore open roles" [level=2] [ref=e215]
+        - paragraph [ref=e217]: Discover our teams, making the world’s marketing and customer engagement teams unstoppable
+        - generic [ref=e218]:
+          - generic [ref=e220]:
+            - heading "Customer Education" [level=3] [ref=e222]
+            - paragraph [ref=e224]: We believe that knowledge is power. Our Customer Education team creates impactful learning experiences, enabling customers to master our platform and achieve their goals with ease.
+            - link "0 Open Positions" [ref=e225] [cursor=pointer]:
+              - /url: https://jobs.lever.co/insiderone
+          - generic [ref=e227]:
+            - heading "Sales" [level=3] [ref=e229]
+            - paragraph [ref=e231]: We don’t take no for an answer. Our sales team builds strong relationships and ensures our customers get exactly what they need in a fast-paced, competitive environment.
+            - link "67 Open Positions" [ref=e232] [cursor=pointer]:
+              - /url: https://jobs.lever.co/insiderone?team=Sales
+          - generic [ref=e234]:
+            - heading "Finance & Business Support" [level=3] [ref=e236]
+            - paragraph [ref=e238]: Go beyond calculations. Showcase Insider One’s performance across the globe and play a pivotal role in shaping the decisions that move us forward.
+            - link "8 Open Positions" [ref=e239] [cursor=pointer]:
+              - /url: https://jobs.lever.co/insiderone?team=Finance%20%26%20Business%20Support
+          - generic [ref=e241]:
+            - heading "People and Culture" [level=3] [ref=e243]
+            - paragraph [ref=e245]: We're not just HR. We drive culture. Our mission is to bring in the best talent, united by a shared purpose, to build a community of change-makers who embody our values and help shape the future of our organization.
+            - link "9 Open Positions" [ref=e246] [cursor=pointer]:
+              - /url: https://jobs.lever.co/insiderone?team=Human%20Resources
+          - generic [ref=e248]:
+            - heading "Marketing" [level=3] [ref=e250]
+            - paragraph [ref=e252]: We are the creators, the thinkers, and the doers who bring Insider One’s vision to life. We craft experiences, tell compelling stories, and design campaigns that inspire action, amplify our voice, and fuel growth for the brand globally.
+            - link "7 Open Positions" [ref=e253] [cursor=pointer]:
+              - /url: https://jobs.lever.co/insiderone?team=Marketing%20and%20Communications
+          - generic [ref=e255]:
+            - heading "Software Development" [level=3] [ref=e257]
+            - paragraph [ref=e259]: The Software Development team is where ideas transform into powerful technology. We design, build, and maintain the systems that drive the success of our platform and fuel our customers’ growth.
+            - link "16 Open Positions" [ref=e260] [cursor=pointer]:
+              - /url: https://jobs.lever.co/insiderone?team=Software%20Development
+        - link "See all teams" [ref=e262] [cursor=pointer]:
+          - /url: javascript:void(0);
+    - generic [ref=e267]:
+      - generic [ref=e268]:
+        - generic [ref=e269]:
+          - heading "Our locations" [level=2] [ref=e271]
+          - paragraph [ref=e273]: Explore our 30+ offices across the world, home to 1,500+ Insiders
+        - generic [ref=e274]:
+          - button "Previous slide" [disabled]
+          - button "Next slide" [ref=e275] [cursor=pointer]
+      - generic [ref=e277]:
+        - group "1 / 30" [ref=e278]:
+          - generic [ref=e281]:
+            - heading "New York" [level=3] [ref=e282]
+            - generic [ref=e283]:
+              - paragraph [ref=e285]: Insider, 135 Madison Ave, New York, NY, 10016, United States
+              - link "usteam@useinsider.com" [ref=e287] [cursor=pointer]:
+                - /url: mailto:usteam@useinsider.com
+            - link "Get Direction" [ref=e288] [cursor=pointer]:
+              - /url: https://goo.gl/maps/fFwzUobagzcyeNZeA
+              - text: Get Direction
+              - img [ref=e289]
+        - group "2 / 30" [ref=e292]:
+          - generic [ref=e295]:
+            - heading "San Francisco" [level=3] [ref=e296]
+            - generic [ref=e297]:
+              - paragraph [ref=e299]: Insider, 3rd St, San Francisco, CA 94158, United States
+              - link "usteam@useinsider.com" [ref=e301] [cursor=pointer]:
+                - /url: mailto:usteam@useinsider.com
+            - link "Get Direction" [ref=e302] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/xtVZD9wQ83AJCywx9
+              - text: Get Direction
+              - img [ref=e303]
+        - group "3 / 30" [ref=e306]:
+          - generic [ref=e309]:
+            - heading "Toronto" [level=3] [ref=e310]
+            - generic [ref=e311]:
+              - paragraph [ref=e313]: 40 King St W 41st Floor, Toronto, ON M5H 3Y2, Canada
+              - generic [ref=e314]:
+                - link:
+                  - /url: "mailto:"
+            - link "Get Direction" [ref=e315] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/RGNMwDaQF17YjGDv6
+              - text: Get Direction
+              - img [ref=e316]
+        - group "4 / 30" [ref=e319]:
+          - generic [ref=e322]:
+            - heading "São Paulo" [level=3] [ref=e323]
+            - generic [ref=e324]:
+              - paragraph [ref=e326]: Rua Dr. Rubens Gomes Bueno nº 691, esquina com a Avenida das Nações Unidas e Rua Acari, no 29º Subdistrito – Santo Amaro, São Paulo – SP Brazil
+              - link "brazilteam@useinsider.com" [ref=e328] [cursor=pointer]:
+                - /url: mailto:brazilteam@useinsider.com
+            - link "Get Direction" [ref=e329] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/cNXkguZkGNVczckCA
+              - text: Get Direction
+              - img [ref=e330]
+        - group "5 / 30" [ref=e333]:
+          - generic [ref=e336]:
+            - heading "London" [level=3] [ref=e337]
+            - generic [ref=e338]:
+              - paragraph [ref=e340]: Work.Life Fitzrovia Limited, 33 Foley Street, London, W1W 7TL, United Kingdom.
+              - link "uk@useinsider.com" [ref=e342] [cursor=pointer]:
+                - /url: mailto:uk@useinsider.com
+            - link "Get Direction" [ref=e343] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/AUwxeofUmLqVWEbz7
+              - text: Get Direction
+              - img [ref=e344]
+        - group "6 / 30" [ref=e347]:
+          - generic [ref=e350]:
+            - heading "Paris" [level=3] [ref=e351]
+            - generic [ref=e352]:
+              - paragraph [ref=e354]: 61, Boulevard Haussmann, 75008, Third Floor, Paris, France
+              - link "franceteam@useinsider.com" [ref=e356] [cursor=pointer]:
+                - /url: mailto:franceteam@useinsider.com
+            - link "Get Direction" [ref=e357] [cursor=pointer]:
+              - /url: https://goo.gl/maps/r7LZ83aKEFzpUr6w7
+              - text: Get Direction
+              - img [ref=e358]
+        - group "7 / 30" [ref=e361]:
+          - generic [ref=e364]:
+            - heading "Berlin" [level=3] [ref=e365]
+            - generic [ref=e366]:
+              - paragraph [ref=e368]: Französische Str., 10117 Berlin, Germany
+              - generic [ref=e369]:
+                - link:
+                  - /url: "mailto:"
+            - link "Get Direction" [ref=e370] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/yqUNtrybxgSepKUSA
+              - text: Get Direction
+              - img [ref=e371]
+        - group "8 / 30" [ref=e374]:
+          - generic [ref=e377]:
+            - heading "Madrid" [level=3] [ref=e378]
+            - generic [ref=e379]:
+              - paragraph [ref=e381]: 28010 Madrid, Calle Caracas No:6, Spain
+              - generic [ref=e382]:
+                - link:
+                  - /url: "mailto:"
+            - link "Get Direction" [ref=e383] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/jrhQGUdhaXokTh199
+              - text: Get Direction
+              - img [ref=e384]
+        - group "9 / 30" [ref=e387]:
+          - generic [ref=e390]:
+            - heading "Amsterdam" [level=3] [ref=e391]
+            - generic [ref=e392]:
+              - paragraph [ref=e394]: Mr.Treublaan 7, 1097 AH Amsterdam, Netherlands
+              - generic [ref=e395]:
+                - link:
+                  - /url: "mailto:"
+            - link "Get Direction" [ref=e396] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/5DssUZ538eD6oWfp6
+              - text: Get Direction
+              - img [ref=e397]
+        - group "10 / 30" [ref=e400]:
+          - generic [ref=e403]:
+            - heading "Brussels" [level=3] [ref=e404]
+            - generic [ref=e405]:
+              - paragraph [ref=e407]: Rue Montoyers, 1000 Bruxelles, Belgium
+              - generic [ref=e408]:
+                - link:
+                  - /url: "mailto:"
+            - link "Get Direction" [ref=e409] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/yL8htFw58WNGEuy7A
+              - text: Get Direction
+              - img [ref=e410]
+        - group "11 / 30" [ref=e413]:
+          - generic [ref=e416]:
+            - heading "Warsaw" [level=3] [ref=e417]
+            - generic [ref=e418]:
+              - paragraph [ref=e420]: Prosta 20, 00-850 Warsaw, Województwo mazowieckie 00-850, Office No.04-111, Poland
+              - link "polandteam@useinsider.com" [ref=e422] [cursor=pointer]:
+                - /url: mailto:polandteam@useinsider.com
+            - link "Get Direction" [ref=e423] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/Y6CvLiUkjj84VNzX6
+              - text: Get Direction
+              - img [ref=e424]
+        - group "12 / 30" [ref=e427]:
+          - generic [ref=e430]:
+            - heading "Sydney" [level=3] [ref=e431]
+            - generic [ref=e432]:
+              - paragraph [ref=e434]: Wework 383 George St. Sydney NSW 2000, Australia
+              - link "australiateam@useinsider.com" [ref=e436] [cursor=pointer]:
+                - /url: mailto:australiateam@useinsider.com
+            - link "Get Direction" [ref=e437] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/TvwyEDooDJaTCf3N6
+              - text: Get Direction
+              - img [ref=e438]
+        - group "13 / 30" [ref=e441]:
+          - generic [ref=e444]:
+            - heading "Wellington" [level=3] [ref=e445]
+            - generic [ref=e446]:
+              - paragraph [ref=e448]: Insider, Manners Street, Te Aro, Wellington 6011, New Zealand
+              - generic [ref=e449]:
+                - link:
+                  - /url: "mailto:"
+            - link "Get Direction" [ref=e450] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/VmZoDMTuG6Bg2yzn9
+              - text: Get Direction
+              - img [ref=e451]
+        - group "14 / 30" [ref=e454]:
+          - generic [ref=e457]:
+            - heading "Dubai" [level=3] [ref=e458]
+            - generic [ref=e459]:
+              - paragraph [ref=e461]: "Unit No: 3405-14, The Dome Tower, Plot No: JLT-PH1-N1, Jumeirah Lakes Towers Dubai, UAE"
+              - link "mena@useinsider.com" [ref=e463] [cursor=pointer]:
+                - /url: mailto:mena@useinsider.com
+            - link "Get Direction" [ref=e464] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/TyHKmEy1PjNvPasY7
+              - text: Get Direction
+              - img [ref=e465]
+        - group "15 / 30" [ref=e468]:
+          - generic [ref=e471]:
+            - heading "Cape Town" [level=3] [ref=e472]
+            - generic [ref=e473]:
+              - paragraph [ref=e475]: Insider, Raapenberg Road, Golf Park, Mowbray, Cape Town, 7700, South Africa
+              - generic [ref=e476]:
+                - link:
+                  - /url: "mailto:"
+            - link "Get Direction" [ref=e477] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/xCqriaGhEe31BzfAA
+              - text: Get Direction
+              - img [ref=e478]
+        - group "16 / 30" [ref=e481]:
+          - generic [ref=e484]:
+            - heading "Tokyo" [level=3] [ref=e485]
+            - generic [ref=e486]:
+              - paragraph [ref=e488]: Shinagawa City, Tokyo 141-0021, Japan
+              - link "japanteam@useinsider.com" [ref=e490] [cursor=pointer]:
+                - /url: mailto:japanteam@useinsider.com
+            - link "Get Direction" [ref=e491] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/RpCxUkzpjWPbpez48
+              - text: Get Direction
+              - img [ref=e492]
+        - group "17 / 30" [ref=e495]:
+          - generic [ref=e498]:
+            - heading "Seoul" [level=3] [ref=e499]
+            - generic [ref=e500]:
+              - paragraph [ref=e502]: Seul, Jung-gu, Namdaemun-ro 7-gil 11-5, Chang Kang Building (Sogong-dong 65-1) Floor:8, South Korea
+              - link "koreateam@useinsider.com" [ref=e504] [cursor=pointer]:
+                - /url: mailto:koreateam@useinsider.com
+            - link "Get Direction" [ref=e505] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/7L4sTq7dLFFNN27e6
+              - text: Get Direction
+              - img [ref=e506]
+        - group "18 / 30" [ref=e509]:
+          - generic [ref=e512]:
+            - heading "Bangkok" [level=3] [ref=e513]
+            - generic [ref=e514]:
+              - paragraph [ref=e516]: No. 88 The Parq Building, Room No. 07-107, 7th Floor, Ratchadaphisek Road, Klongtoey Sub-district, Klongtoey District, Bangkok.
+              - link "thailandteam@useinsider.com" [ref=e518] [cursor=pointer]:
+                - /url: mailto:thailandteam@useinsider.com
+            - link "Get Direction" [ref=e519] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/gFCZHHpByUArQNiLA
+              - text: Get Direction
+              - img [ref=e520]
+        - group "19 / 30" [ref=e523]:
+          - generic [ref=e526]:
+            - heading "Jakarta" [level=3] [ref=e527]
+            - generic [ref=e528]:
+              - paragraph [ref=e530]: Wework Noble House Lt. 29-30 Noble House, Jl. DR. Ide Anak Agung Gde Agung KAV. E4.2 No. 02, RT. 005, RW. 002, Kuningan Timur, Setiabudi, Jakarta Selatan 12950, Indonesia
+              - link "indonesia@useinsider.com" [ref=e532] [cursor=pointer]:
+                - /url: mailto:indonesia@useinsider.com
+            - link "Get Direction" [ref=e533] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/gPqnekJfptsAENbj7
+              - text: Get Direction
+              - img [ref=e534]
+        - group "20 / 30" [ref=e537]:
+          - generic [ref=e540]:
+            - heading "Hong Kong" [level=3] [ref=e541]
+            - generic [ref=e542]:
+              - paragraph [ref=e544]: Cyberport, Cyberport Rd, Pok Fu Lam, Hong Kong
+              - generic [ref=e545]:
+                - link:
+                  - /url: "mailto:"
+            - link "Get Direction" [ref=e546] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/jvQW73FWPiAXvc3R8
+              - text: Get Direction
+              - img [ref=e547]
+        - group "21 / 30" [ref=e550]:
+          - generic [ref=e553]:
+            - heading "Taipei" [level=3] [ref=e554]
+            - generic [ref=e555]:
+              - paragraph [ref=e557]: 14F.-20F., No. 206, Sec. 1, Keelung Rd., Xinyi Dist., Taipei City 110, Taiwan (R.O.C.)
+              - link "taiwan@useinsider.com" [ref=e559] [cursor=pointer]:
+                - /url: mailto:taiwan@useinsider.com
+            - link "Get Direction" [ref=e560] [cursor=pointer]:
+              - /url: https://share.google/MQZnXEHIHtom0xlRy
+              - text: Get Direction
+              - img [ref=e561]
+        - group "22 / 30" [ref=e564]:
+          - generic [ref=e567]:
+            - heading "Kuala Lumpur" [level=3] [ref=e568]
+            - generic [ref=e569]:
+              - paragraph [ref=e571]: Colony @ Eco City,Levels 16 - 20, Boutique Office 1,(Pillar 11), KL Eco City, Pantai Baru, Jalan Bangsar, Kuala Lumpur, 59200 Malaysia
+              - link "malaysiateam@useinsider.com" [ref=e573] [cursor=pointer]:
+                - /url: mailto:malaysiateam@useinsider.com
+            - link "Get Direction" [ref=e574] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/gFCZHHpByUArQNiLA
+              - text: Get Direction
+              - img [ref=e575]
+        - group "23 / 30" [ref=e578]:
+          - generic [ref=e581]:
+            - heading "Ho Chi Minh City" [level=3] [ref=e582]
+            - generic [ref=e583]:
+              - paragraph [ref=e585]: Building No. 105–107 Cô Giang, Cô Giang Ward, District 1, Ho Chi Minh City, Vietnam
+              - link "vietnamteam@useinsider.com" [ref=e587] [cursor=pointer]:
+                - /url: "mailto:vietnamteam@useinsider.com "
+            - link "Get Direction" [ref=e588] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/7WUVe4Py4qpuLJtE8
+              - text: Get Direction
+              - img [ref=e589]
+        - group "24 / 30" [ref=e592]:
+          - generic [ref=e595]:
+            - heading "Hanoi" [level=3] [ref=e596]
+            - generic [ref=e597]:
+              - paragraph [ref=e599]: Tiktak Coworking Space, Tầng 4 (4th Floor), Lancaster Luminaire Building, No. 1152 Đường Láng, Đống Đa District, Hanoi City, Vietnam
+              - link "vietnamteam@useinsider.com" [ref=e601] [cursor=pointer]:
+                - /url: "mailto:vietnamteam@useinsider.com "
+            - link "Get Direction" [ref=e602] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/q4ugstdVAipry5rT6
+              - text: Get Direction
+              - img [ref=e603]
+        - group "25 / 30" [ref=e606]:
+          - generic [ref=e609]:
+            - heading "New Delhi" [level=3] [ref=e610]
+            - generic [ref=e611]:
+              - paragraph [ref=e613]: Connaught Cir, Block L, Connaught Place, New Delhi, Delhi 110001, India
+              - generic [ref=e614]:
+                - link:
+                  - /url: "mailto:"
+            - link "Get Direction" [ref=e615] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/2y1x8SN4LaM9b5M5A
+              - text: Get Direction
+              - img [ref=e616]
+        - group "26 / 30" [ref=e619]:
+          - generic [ref=e622]:
+            - heading "Istanbul" [level=3] [ref=e623]
+            - generic [ref=e624]:
+              - paragraph [ref=e626]: Sultan Selim Mah. Libadiye Sok, No:3 Daire:1, Kağıthane, İstanbul, Türkiye, 34415
+              - link "turkey@useinsider.com" [ref=e628] [cursor=pointer]:
+                - /url: mailto:turkey@useinsider.com
+            - link "Get Direction" [ref=e629] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/VVzpXaEaLahm1KsH7
+              - text: Get Direction
+              - img [ref=e630]
+        - group "27 / 30" [ref=e633]:
+          - generic [ref=e636]:
+            - heading "Ankara" [level=3] [ref=e637]
+            - generic [ref=e638]:
+              - paragraph [ref=e640]: Mustafa Kemal Mah. Dumlupınar Buvarı No:280/G K2 / 7-9 Çankaya / Ankara Türkiye
+              - link "ankarateam@useinsider.com" [ref=e642] [cursor=pointer]:
+                - /url: mailto:ankarateam@useinsider.com
+            - link "Get Direction" [ref=e643] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/qtaxeLVH8JeZgpbC6
+              - text: Get Direction
+              - img [ref=e644]
+        - group "28 / 30" [ref=e647]:
+          - generic [ref=e650]:
+            - heading "Antalya" [level=3] [ref=e651]
+            - generic [ref=e652]:
+              - paragraph [ref=e654]: "AOSB 3. Kısım Mah. 40 Cad. Antalya OSB Teknopark Hizmet Binası No:4 Kat:2 / 206, Kat: 3 / 303 Döşemealtı - Antalya Türkiye"
+              - generic [ref=e655]:
+                - link:
+                  - /url: "mailto:"
+            - link "Get Direction" [ref=e656] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/Nj4kiYJvVBZFrNn38
+              - text: Get Direction
+              - img [ref=e657]
+        - group "29 / 30" [ref=e660]:
+          - generic [ref=e663]:
+            - heading "Mexico City" [level=3] [ref=e664]
+            - generic [ref=e665]:
+              - paragraph [ref=e667]: Blvd. Miguel de Cervantes Saavedra 301, Amp Granada, Miguel Hidalgo, 11520 Ciudad de México, CDMX, Mexico
+              - generic [ref=e668]:
+                - link:
+                  - /url: "mailto:"
+            - link "Get Direction" [ref=e669] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/jfPMfGkSWTkJS1pU9
+              - text: Get Direction
+              - img [ref=e670]
+        - group "30 / 30" [ref=e673]:
+          - generic [ref=e676]:
+            - heading "Bogota" [level=3] [ref=e677]
+            - generic [ref=e678]:
+              - paragraph [ref=e680]: Carrera 7#116-50 Bogota Colombia
+              - generic [ref=e681]:
+                - link:
+                  - /url: "mailto:"
+            - link "Get Direction" [ref=e682] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/5BKU1oGDfhewxCSh9
+              - text: Get Direction
+              - img [ref=e683]
+  - contentinfo [ref=e686]:
+    - generic [ref=e689]:
+      - generic [ref=e690]:
+        - generic [ref=e692]:
+          - link [ref=e693] [cursor=pointer]:
+            - /url: https://www.g2.com/products/insider/reviews?utm_source=rewards-badge
+          - link [ref=e694] [cursor=pointer]:
+            - /url: https://www.g2.com/products/insider/reviews?utm_source=rewards-badge
+          - link [ref=e695] [cursor=pointer]:
+            - /url: https://www.g2.com/products/insider/reviews?utm_source=rewards-badge
+          - link [ref=e696] [cursor=pointer]:
+            - /url: https://insiderone.com/iso-270012013-information-safety-management-system-certificate/
+          - link [ref=e697] [cursor=pointer]:
+            - /url: https://www.eprivacy.eu/fileadmin/Redakteur/PDF/Zertifikate/20230203_eps_certificate_Insider.pdf
+          - link [ref=e699] [cursor=pointer]:
+            - /url: https://cloudsecurityalliance.org/star/registry/insider-sg-pte-ltd
+          - link [ref=e700] [cursor=pointer]:
+            - /url: https://insiderone.com/soc-2-examination-for-insider-growth-management-platform/
+        - generic [ref=e702]:
+          - heading "Join our community of 200K marketing and customer engagement professionals." [level=3] [ref=e704]
+          - generic [ref=e707]:
+            - group [ref=e708]:
+              - textbox "Business Email*" [ref=e711]:
+                - /placeholder: Business Email
+              - combobox "Industry*" [ref=e716] [cursor=pointer]:
+                - textbox "Industry*" [ref=e717]
+            - button "Submit" [ref=e720] [cursor=pointer]
+          - paragraph [ref=e722]:
+            - text: Please note that we will treat your data with respect, for further details on this you can check our
+            - link "Privacy Policy" [ref=e723] [cursor=pointer]:
+              - /url: /privacy-policy/
+        - generic [ref=e725]:
+          - generic [ref=e726]:
+            - generic [ref=e727]:
+              - heading "PLATFORM" [level=3] [ref=e729]
+              - link "Platform Overview Platform Overview" [ref=e731] [cursor=pointer]:
+                - /url: /platform/
+            - generic [ref=e732]:
+              - heading "CAPABILITIES" [level=3] [ref=e734]
+              - generic [ref=e735]:
+                - link "Customer Data Management Customer Data Management" [ref=e736] [cursor=pointer]:
+                  - /url: /customer-data-management/
+                - link "Insider One AI Insider One AI" [ref=e737] [cursor=pointer]:
+                  - /url: /ai-overview/
+                - link "Personalization Personalization" [ref=e738] [cursor=pointer]:
+                  - /url: /ai-personalization/
+                - link "Journey Orchestration Journey Orchestration" [ref=e739] [cursor=pointer]:
+                  - /url: /customer-journey/orchestration/
+                - link "Reporting & Data Reporting & Data" [ref=e740] [cursor=pointer]:
+                  - /url: /reporting-analytics/
+                - link "Behavioral Analytics Behavioral Analytics" [ref=e741] [cursor=pointer]:
+                  - /url: /behavioral-analytics/
+          - generic [ref=e743]:
+            - heading "CHANNELS" [level=3] [ref=e745]
+            - generic [ref=e746]:
+              - link "Web Web" [ref=e747] [cursor=pointer]:
+                - /url: /channels/web/
+              - link "Email Email" [ref=e748] [cursor=pointer]:
+                - /url: /channels/email/
+              - link "Site Search Site Search" [ref=e749] [cursor=pointer]:
+                - /url: /eureka-search/
+              - link "Conversational CX Conversational CX" [ref=e750] [cursor=pointer]:
+                - /url: /conversational-cx/
+              - link "WhatsApp WhatsApp" [ref=e751] [cursor=pointer]:
+                - /url: /channels/whatsapp/
+              - link "Web Push Web Push" [ref=e752] [cursor=pointer]:
+                - /url: /channels/web-push/
+              - link "InStory InStory" [ref=e753] [cursor=pointer]:
+                - /url: /instory-product-discovery-solution/
+              - link "App App" [ref=e754] [cursor=pointer]:
+                - /url: /channels/app/
+              - link "SMS & RCS SMS & RCS" [ref=e755] [cursor=pointer]:
+                - /url: /channels/sms/
+          - generic [ref=e757]:
+            - heading "INDUSTRIES" [level=3] [ref=e759]
+            - generic [ref=e760]:
+              - link "Retail & Ecommerce Retail & Ecommerce" [ref=e761] [cursor=pointer]:
+                - /url: /industries/retail/
+              - link "Beauty & Cosmetics Beauty & Cosmetics" [ref=e762] [cursor=pointer]:
+                - /url: /beauty-cosmetics/
+              - link "Automotive Automotive" [ref=e763] [cursor=pointer]:
+                - /url: /industries/automotive/
+              - link "Financial Services Financial Services" [ref=e764] [cursor=pointer]:
+                - /url: /industries/finance/
+              - link "Travel & Hospitality Travel & Hospitality" [ref=e765] [cursor=pointer]:
+                - /url: /industries/travel/
+              - link "Telecommunications Telecommunications" [ref=e766] [cursor=pointer]:
+                - /url: /industries/telecom/
+          - generic [ref=e768]:
+            - heading "RESOURCES" [level=3] [ref=e770]
+            - generic [ref=e771]:
+              - link "Success Stories Success Stories" [ref=e772] [cursor=pointer]:
+                - /url: /case-studies
+              - link "Ebooks Ebooks" [ref=e773] [cursor=pointer]:
+                - /url: /ebook
+              - link "Glossary Glossary" [ref=e774] [cursor=pointer]:
+                - /url: /glossary
+              - link "Blog Blog" [ref=e775] [cursor=pointer]:
+                - /url: /blog
+              - link "Interactive Platform Tour Interactive Platform Tour" [ref=e776] [cursor=pointer]:
+                - /url: /product-demo-hub/
+              - link "WhatsApp Explorer WhatsApp Explorer" [ref=e777] [cursor=pointer]:
+                - /url: /whatsapp-templates/
+              - link "SMS Template Library SMS Template Library" [ref=e778] [cursor=pointer]:
+                - /url: /sms-templates/
+          - generic [ref=e780]:
+            - heading "COMPANY" [level=3] [ref=e782]
+            - generic [ref=e783]:
+              - link "About us About us" [ref=e784] [cursor=pointer]:
+                - /url: /about-us/
+              - link "Partners Partners" [ref=e785] [cursor=pointer]:
+                - /url: /partners/
+              - link "Newsroom Newsroom" [ref=e786] [cursor=pointer]:
+                - /url: /newsroom/
+              - link "Integrations Integrations" [ref=e787] [cursor=pointer]:
+                - /url: /integrations/
+              - link "Contact us Contact us" [ref=e788] [cursor=pointer]:
+                - /url: /contact-us/
+              - link "We're hiring We're hiring" [ref=e789] [cursor=pointer]:
+                - /url: /careers/
+          - generic [ref=e791]:
+            - heading "WHY INSIDER ONE" [level=3] [ref=e793]
+            - generic [ref=e794]:
+              - link "The Insider One Difference The Insider One Difference" [ref=e795] [cursor=pointer]:
+                - /url: /why-insiderone/
+              - link "Switch to Insider One Switch to Insider One" [ref=e796] [cursor=pointer]:
+                - /url: /insiderone-switch/
+              - link "Join the $0 Migration Movement™ Join the $0 Migration Movement™" [ref=e797] [cursor=pointer]:
+                - /url: https://insiderone.com/the-zero-dollar-migration-movement/
+              - link "Compare Vendors Compare Vendors" [ref=e798] [cursor=pointer]:
+                - /url: /compare-insiderone/
+              - link "Insider One vs Bloomreach Insider One vs Bloomreach" [ref=e799] [cursor=pointer]:
+                - /url: /compare-insiderone/#insiderone-vs-bloomreach
+              - link "Insider One vs Braze Insider One vs Braze" [ref=e800] [cursor=pointer]:
+                - /url: /compare-insiderone/#insiderone-vs-braze
+              - link "Insider One vs Salesforce Insider One vs Salesforce" [ref=e801] [cursor=pointer]:
+                - /url: /compare-insiderone/#insiderone-vs-salesforce
+              - link "Insider One vs Moengage Insider One vs Moengage" [ref=e802] [cursor=pointer]:
+                - /url: /compare-insiderone/#insiderone-vs-moengage
+        - generic [ref=e806]:
+          - heading "ESSENTIAL GUIDES" [level=3] [ref=e808]
+          - generic [ref=e809]:
+            - link "Enterprise CDP Enterprise CDP" [ref=e810] [cursor=pointer]:
+              - /url: /enterprise-cdp/
+            - link "Best Ecommerce Personalization Software Best Ecommerce Personalization Software" [ref=e811] [cursor=pointer]:
+              - /url: /ecommerce-personalization-software/
+            - link "Journey Orchestration Platforms Journey Orchestration Platforms" [ref=e812] [cursor=pointer]:
+              - /url: /journey-orchestration-platforms/
+            - link "Best Customer Data Platform Best Customer Data Platform" [ref=e813] [cursor=pointer]:
+              - /url: /best-customer-data-platform/
+            - link "Marketing Automation Platforms Marketing Automation Platforms" [ref=e814] [cursor=pointer]:
+              - /url: /marketing-automation-platforms/
+            - link "Best Email Marketing Software Best Email Marketing Software" [ref=e815] [cursor=pointer]:
+              - /url: /best-email-marketing-software/
+            - link "Customer Data Integration Customer Data Integration" [ref=e816] [cursor=pointer]:
+              - /url: /customer-data-integration/
+            - link "Cross-Channel Marketing Cross-Channel Marketing" [ref=e817] [cursor=pointer]:
+              - /url: /cross-channel-marketing/
+            - link "Customer Engagement Platform Customer Engagement Platform" [ref=e818] [cursor=pointer]:
+              - /url: /customer-engagement-platforms/
+            - link "Whatsapp Marketing Software Whatsapp Marketing Software" [ref=e819] [cursor=pointer]:
+              - /url: /whatsapp-marketing-software/
+        - link [ref=e822] [cursor=pointer]:
+          - /url: https://insiderone.com
+        - generic [ref=e824]:
+          - paragraph [ref=e826]: © 2026 Insider One. All rights reserved.
+          - generic [ref=e827]:
+            - link [ref=e828] [cursor=pointer]:
+              - /url: https://www.facebook.com/insideronehq/
+            - link [ref=e829] [cursor=pointer]:
+              - /url: https://x.com/insideronehq
+            - link [ref=e830] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/insiderone/
+            - link [ref=e831] [cursor=pointer]:
+              - /url: https://www.youtube.com/@InsiderOneHQ
+            - link [ref=e832] [cursor=pointer]:
+              - /url: https://www.instagram.com/insideronehq/
+          - generic [ref=e833]:
+            - link "Privacy Policy" [ref=e834] [cursor=pointer]:
+              - /url: /privacy-policy/
+            - link "Terms of Use" [ref=e835] [cursor=pointer]:
+              - /url: /terms-of-use/
+            - link "Security" [ref=e836] [cursor=pointer]:
+              - /url: /security/
+            - link "Legal" [ref=e837] [cursor=pointer]:
+              - /url: /legal/
+            - link "Manage consent" [ref=e838] [cursor=pointer]:
+              - /url: javascript:void(0);
+      - img [ref=e841]
+  - generic [ref=e843]: desktop
+```
